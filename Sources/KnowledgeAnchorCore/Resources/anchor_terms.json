@@ -1,0 +1,93 @@
+[
+  {
+    "id": "loss-aversion",
+    "title": "损失厌恶",
+    "discipline": "psychology",
+    "topics": ["决策心理学", "行为经济学", "风险感知"],
+    "summary": "人们对损失的痛感通常强于同等收益带来的愉悦。",
+    "explanation": "损失厌恶描述了人在权衡收益和损失时的不对称反应。同样金额的损失往往比收益更能影响情绪和选择，因此人们可能过度保守，或为了避免确认损失而拖延行动。",
+    "example": "投资者持有亏损股票不愿卖出，却很快卖掉小幅盈利的股票，因为卖出亏损会让损失变得真实。",
+    "misconception": "损失厌恶不是简单的害怕风险；它强调损失和收益在心理权重上的不对称。",
+    "useCases": ["理解投资止损困难", "设计价格和退款策略", "解释用户对功能移除的强烈反应"],
+    "relatedIds": ["prospect-theory", "endowment-effect", "sunk-cost-fallacy"],
+    "paths": ["behavioral-decision-making", "investing-biases"]
+  },
+  {
+    "id": "prospect-theory",
+    "title": "前景理论",
+    "discipline": "economics",
+    "topics": ["行为经济学", "风险决策", "价值函数"],
+    "summary": "人在不确定条件下会以参考点来评估收益和损失，而不是只看最终财富。",
+    "explanation": "前景理论认为，选择会受到参考点、损失厌恶和概率权重的共同影响。人们面对收益时常表现为风险规避，面对损失时可能转向风险寻求。",
+    "example": "两个方案的期望值相近时，描述为避免损失的方案可能比获得收益的方案更有吸引力。",
+    "misconception": "前景理论不是说人总是不理性，而是说明真实选择系统性偏离传统期望效用模型。",
+    "useCases": ["分析保险购买", "理解金融市场行为", "设计选择架构"],
+    "relatedIds": ["loss-aversion", "endowment-effect"],
+    "paths": ["behavioral-decision-making", "behavioral-economics"]
+  },
+  {
+    "id": "endowment-effect",
+    "title": "禀赋效应",
+    "discipline": "psychology",
+    "topics": ["所有权", "估值偏差", "行为经济学"],
+    "summary": "人们会因为拥有某物而提高对它的主观估值。",
+    "explanation": "禀赋效应说明所有权会改变价值判断。获得某物之后，放弃它会被感受为损失，因此卖方要价往往高于买方愿付价格。",
+    "example": "用户试用高级功能后，再被要求回到免费版，会觉得像失去已经属于自己的东西。",
+    "misconception": "禀赋效应不要求物品客观价值变高；变化发生在拥有者的心理估值中。",
+    "useCases": ["设置免费试用", "谈判定价", "解释二手交易中的要价差异"],
+    "relatedIds": ["loss-aversion", "prospect-theory"],
+    "paths": ["behavioral-decision-making", "product-psychology"]
+  },
+  {
+    "id": "sunk-cost-fallacy",
+    "title": "沉没成本谬误",
+    "discipline": "economics",
+    "topics": ["决策偏差", "成本判断", "资源配置"],
+    "summary": "已经无法收回的投入不应影响未来决策，但人们常被它牵引。",
+    "explanation": "沉没成本谬误发生在人们因为过去投入了时间、金钱或精力，而继续推进一个未来收益不佳的选择。理性决策应只比较未来成本和未来收益。",
+    "example": "项目明显没有市场前景，但团队因为已经投入半年开发而继续追加预算。",
+    "misconception": "坚持长期投入不一定是沉没成本谬误；关键在于继续投入是否仍有正的未来回报。",
+    "useCases": ["项目复盘", "投资决策", "个人时间管理"],
+    "relatedIds": ["loss-aversion", "commitment-escalation", "cognitive-dissonance"],
+    "paths": ["behavioral-decision-making", "investing-biases"]
+  },
+  {
+    "id": "commitment-escalation",
+    "title": "承诺升级",
+    "discipline": "psychology",
+    "topics": ["组织行为", "决策升级", "自我辩护"],
+    "summary": "人在已经公开或持续投入后，可能加码一个效果不佳的选择。",
+    "explanation": "承诺升级通常来自面子、责任归属和自我一致性的压力。决策者为了证明原先选择正确，可能忽视新证据并继续投入。",
+    "example": "管理者不愿叫停自己主导的失败项目，因为停下意味着承认当初判断错误。",
+    "misconception": "承诺升级不是所有坚持都是错误；只有当新证据显示继续投入不划算时，加码才成为偏差。",
+    "useCases": ["治理项目失控", "设置止损规则", "改进组织决策流程"],
+    "relatedIds": ["sunk-cost-fallacy", "cognitive-dissonance", "confirmation-bias"],
+    "paths": ["behavioral-decision-making", "organization-behavior"]
+  },
+  {
+    "id": "cognitive-dissonance",
+    "title": "认知失调",
+    "discipline": "psychology",
+    "topics": ["态度改变", "自我一致性", "动机心理学"],
+    "summary": "当信念、态度和行为相互冲突时，人会感到不适并试图降低冲突。",
+    "explanation": "认知失调会推动人们改变信念、重新解释事实，或调整行为来恢复心理一致性。它常出现在选择之后、犯错之后或价值观被挑战时。",
+    "example": "购买昂贵课程后发现质量一般，学员可能强调它带来的少量收获，以减轻后悔感。",
+    "misconception": "认知失调不是普通的意见不同，而是个人内部认知之间产生冲突和压力。",
+    "useCases": ["理解消费后辩护", "设计行为改变干预", "分析组织中的错误合理化"],
+    "relatedIds": ["commitment-escalation", "sunk-cost-fallacy", "confirmation-bias"],
+    "paths": ["behavioral-decision-making", "social-psychology"]
+  },
+  {
+    "id": "confirmation-bias",
+    "title": "确认偏误",
+    "discipline": "psychology",
+    "topics": ["信息处理", "信念更新", "判断偏差"],
+    "summary": "人们倾向于寻找、解释和记住支持既有观点的信息。",
+    "explanation": "确认偏误会让人更容易接受符合预期的证据，同时低估或反驳相反证据。它会削弱学习速度，并让错误信念在反馈面前持续存在。",
+    "example": "投资者看好某家公司后，只关注利好分析，忽略财务质量恶化的信号。",
+    "misconception": "确认偏误不是故意撒谎；它常以自动化的信息筛选和解释方式出现。",
+    "useCases": ["改进研究流程", "设计反证清单", "降低团队决策盲点"],
+    "relatedIds": ["cognitive-dissonance", "commitment-escalation"],
+    "paths": ["behavioral-decision-making", "critical-thinking"]
+  }
+]
