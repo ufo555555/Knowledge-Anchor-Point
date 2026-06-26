@@ -4,12 +4,12 @@ public struct AnchorTerm: Codable, Equatable, Identifiable, Sendable {
     public let discipline: Discipline
     public let topics: [String]
     public let summary: String
-    public let explanation: String
+    public let explanation: [String]
     public let example: String
     public let misconception: String
     public let useCases: [String]
     public let relatedIds: [String]
-    public let paths: [String]
+    public let paths: [[String]]
 
     public init(
         id: String,
@@ -17,12 +17,12 @@ public struct AnchorTerm: Codable, Equatable, Identifiable, Sendable {
         discipline: Discipline,
         topics: [String],
         summary: String,
-        explanation: String,
+        explanation: [String],
         example: String,
         misconception: String,
         useCases: [String],
         relatedIds: [String],
-        paths: [String]
+        paths: [[String]]
     ) {
         self.id = id
         self.title = title
