@@ -1,3 +1,5 @@
+import Foundation
+
 public struct AnchorTerm: Codable, Equatable, Identifiable, Sendable {
     public let id: String
     public let title: String

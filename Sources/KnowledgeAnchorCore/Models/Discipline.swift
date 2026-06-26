@@ -1,3 +1,5 @@
+import Foundation
+
 public enum Discipline: String, Codable, CaseIterable, Identifiable, Sendable {
     case psychology
     case economics
