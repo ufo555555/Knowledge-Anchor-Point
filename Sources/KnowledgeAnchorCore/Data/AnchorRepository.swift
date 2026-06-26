@@ -1,0 +1,42 @@
+import Foundation
+
+public final class AnchorRepository: Sendable {
+    public let terms: [AnchorTerm]
+    private let termsById: [String: AnchorTerm]
+
+    public init(terms: [AnchorTerm]) {
+        self.terms = terms
+        self.termsById = Dictionary(uniqueKeysWithValues: terms.map { ($0.id, $0) })
+    }
+
+    public static func bundled() throws -> AnchorRepository {
+        try AnchorRepository(terms: loadBundledTerms())
+    }
+
+    public static func loadBundledTerms() throws -> [AnchorTerm] {
+        guard let url = Bundle.module.url(forResource: "anchor_terms", withExtension: "json") else {
+            throw AnchorRepositoryError.resourceMissing("anchor_terms.json")
+        }
+
+        let data = try Data(contentsOf: url)
+        return try JSONDecoder().decode([AnchorTerm].self, from: data)
+    }
+
+    public func term(id: String) -> AnchorTerm? {
+        termsById[id]
+    }
+
+    public func validateRelationships() throws {
+        for term in terms {
+            for relatedId in term.relatedIds where termsById[relatedId] == nil {
+                throw AnchorRepositoryError.invalidRelatedId(termId: term.id, relatedId: relatedId)
+            }
+
+            for path in term.paths {
+                for pathId in path where termsById[pathId] == nil {
+                    throw AnchorRepositoryError.invalidPathId(termId: term.id, pathId: pathId)
+                }
+            }
+        }
+    }
+}
