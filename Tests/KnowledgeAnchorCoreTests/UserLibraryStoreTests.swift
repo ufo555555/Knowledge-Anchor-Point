@@ -42,4 +42,12 @@ final class UserLibraryStoreTests: XCTestCase {
 
         XCTAssertEqual(store.recentIds, ["sunk-cost-fallacy", "endowment-effect", "loss-aversion"])
     }
+
+    func testNegativeRecentLimitDoesNotRecordRecentTerms() {
+        let store = UserLibraryStore(userDefaults: defaults, maxRecentCount: -1)
+
+        store.recordRecent("loss-aversion")
+
+        XCTAssertEqual(store.recentIds, [])
+    }
 }

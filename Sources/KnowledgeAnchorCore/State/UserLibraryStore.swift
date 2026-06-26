@@ -11,7 +11,7 @@ public final class UserLibraryStore {
 
     public init(userDefaults: UserDefaults = .standard, maxRecentCount: Int = 20) {
         self.userDefaults = userDefaults
-        self.maxRecentCount = maxRecentCount
+        self.maxRecentCount = max(0, maxRecentCount)
     }
 
     public var favoriteIds: [String] {
