@@ -6,7 +6,19 @@ struct DisciplinesView: View {
     let libraryStore: UserLibraryStore
 
     var body: some View {
-        Text("学科")
-            .navigationTitle("学科")
+        List {
+            ForEach(Discipline.allCases) { discipline in
+                Section(discipline.displayName) {
+                    ForEach(repository.terms(in: discipline)) { term in
+                        NavigationLink {
+                            TermDetailView(term: term, repository: repository, libraryStore: libraryStore)
+                        } label: {
+                            TermRow(term: term)
+                        }
+                    }
+                }
+            }
+        }
+        .navigationTitle("学科")
     }
 }
