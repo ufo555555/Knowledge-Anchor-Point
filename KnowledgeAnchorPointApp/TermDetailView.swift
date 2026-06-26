@@ -5,13 +5,24 @@ struct TermDetailView: View {
     let term: AnchorTerm
     let repository: AnchorRepository
     let libraryStore: UserLibraryStore
+    let navigationTrail: [String]
 
     @State private var isFavorite: Bool
 
     init(term: AnchorTerm, repository: AnchorRepository, libraryStore: UserLibraryStore) {
+        self.init(
+            term: term,
+            repository: repository,
+            libraryStore: libraryStore,
+            navigationTrail: [term.id]
+        )
+    }
+
+    init(term: AnchorTerm, repository: AnchorRepository, libraryStore: UserLibraryStore, navigationTrail: [String]) {
         self.term = term
         self.repository = repository
         self.libraryStore = libraryStore
+        self.navigationTrail = navigationTrail
         _isFavorite = State(initialValue: libraryStore.isFavorite(term.id))
     }
 
@@ -50,6 +61,8 @@ struct TermDetailView: View {
                         ForEach(term.useCases, id: \.self) { useCase in
                             Text(useCase)
                                 .font(.subheadline)
+                                .lineLimit(2)
+                                .fixedSize(horizontal: false, vertical: true)
                                 .padding(.horizontal, 12)
                                 .padding(.vertical, 8)
                                 .background(.thinMaterial, in: Capsule())
@@ -57,7 +70,12 @@ struct TermDetailView: View {
                     }
                 }
 
-                RelatedGraphView(term: term, repository: repository, libraryStore: libraryStore)
+                RelatedGraphView(
+                    term: term,
+                    repository: repository,
+                    libraryStore: libraryStore,
+                    navigationTrail: navigationTrail
+                )
 
                 DetailSection(title: "继续探索") {
                     if term.paths.isEmpty {
@@ -122,6 +140,8 @@ struct TermDetailView: View {
                         Text(topic)
                             .font(.caption)
                             .foregroundStyle(.secondary)
+                            .lineLimit(2)
+                            .fixedSize(horizontal: false, vertical: true)
                             .padding(.horizontal, 10)
                             .padding(.vertical, 6)
                             .background(.secondary.opacity(0.10), in: Capsule())
@@ -169,6 +189,8 @@ private struct PathRow: View {
                     HStack(spacing: 8) {
                         Text(title(for: termId))
                             .font(.subheadline)
+                            .lineLimit(2)
+                            .fixedSize(horizontal: false, vertical: true)
 
                         if offset < termIds.count - 1 {
                             Image(systemName: "chevron.right")
@@ -193,7 +215,8 @@ struct FlowLayout: Layout {
     var spacing: CGFloat = 8
 
     func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
-        let rows = rows(in: proposal.replacingUnspecifiedDimensions().width, subviews: subviews)
+        let availableWidth = proposal.replacingUnspecifiedDimensions().width
+        let rows = rows(in: availableWidth, subviews: subviews)
         let height = rows.reduce(CGFloat.zero) { total, row in
             total + row.height
         } + spacing * CGFloat(max(rows.count - 1, 0))
@@ -224,12 +247,13 @@ struct FlowLayout: Layout {
         let availableWidth = max(maxWidth, 1)
 
         for subview in subviews {
-            let size = subview.sizeThatFits(.unspecified)
+            var size = measuredSize(for: subview, maxWidth: availableWidth)
             let proposedWidth = currentRow.width == 0 ? size.width : currentRow.width + spacing + size.width
 
             if proposedWidth > availableWidth, currentRow.elements.isEmpty == false {
                 rows.append(currentRow)
                 currentRow = FlowRow()
+                size = measuredSize(for: subview, maxWidth: availableWidth)
             }
 
             currentRow.append(subview: subview, size: size, spacing: spacing)
@@ -240,6 +264,16 @@ struct FlowLayout: Layout {
         }
 
         return rows
+    }
+
+    private func measuredSize(for subview: LayoutSubviews.Element, maxWidth: CGFloat) -> CGSize {
+        let proposedWidth = max(maxWidth, 1)
+        let proposedSize = subview.sizeThatFits(ProposedViewSize(width: proposedWidth, height: nil))
+
+        return CGSize(
+            width: min(proposedSize.width, proposedWidth),
+            height: proposedSize.height
+        )
     }
 }
 

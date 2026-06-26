@@ -5,9 +5,12 @@ struct RelatedGraphView: View {
     let term: AnchorTerm
     let repository: AnchorRepository
     let libraryStore: UserLibraryStore
+    let navigationTrail: [String]
 
     private var relatedTerms: [AnchorTerm] {
-        repository.relatedTerms(for: term.id)
+        repository.relatedTerms(for: term.id).filter { relatedTerm in
+            navigationTrail.contains(relatedTerm.id) == false
+        }
     }
 
     private var columns: [GridItem] {
@@ -43,7 +46,8 @@ struct RelatedGraphView: View {
                                 TermDetailView(
                                     term: relatedTerm,
                                     repository: repository,
-                                    libraryStore: libraryStore
+                                    libraryStore: libraryStore,
+                                    navigationTrail: navigationTrail + [relatedTerm.id]
                                 )
                             } label: {
                                 RelatedTermCard(term: relatedTerm)
