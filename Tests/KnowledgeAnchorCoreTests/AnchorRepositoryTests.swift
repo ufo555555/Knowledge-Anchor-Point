@@ -34,7 +34,19 @@ final class AnchorRepositoryTests: XCTestCase {
         }
     }
 
-    private func makeTerm(id: String) -> AnchorTerm {
+    func testValidateRelationshipsChecksDuplicateIdsBeforeRelationships() throws {
+        let repository = AnchorRepository(terms: [
+            makeTerm(id: "first", relatedIds: ["missing"]),
+            makeTerm(id: "duplicate"),
+            makeTerm(id: "duplicate")
+        ])
+
+        XCTAssertThrowsError(try repository.validateRelationships()) { error in
+            XCTAssertEqual(error as? AnchorRepositoryError, .duplicateTermId("duplicate"))
+        }
+    }
+
+    private func makeTerm(id: String, relatedIds: [String] = []) -> AnchorTerm {
         AnchorTerm(
             id: id,
             title: "Test Term",
@@ -45,7 +57,7 @@ final class AnchorRepositoryTests: XCTestCase {
             example: "Example",
             misconception: "Misconception",
             useCases: [],
-            relatedIds: [],
+            relatedIds: relatedIds,
             paths: []
         )
     }

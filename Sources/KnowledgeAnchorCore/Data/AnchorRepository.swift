@@ -33,7 +33,9 @@ public final class AnchorRepository: Sendable {
             guard seenIds.insert(term.id).inserted else {
                 throw AnchorRepositoryError.duplicateTermId(term.id)
             }
+        }
 
+        for term in terms {
             for relatedId in term.relatedIds where termsById[relatedId] == nil {
                 throw AnchorRepositoryError.invalidRelatedId(termId: term.id, relatedId: relatedId)
             }
