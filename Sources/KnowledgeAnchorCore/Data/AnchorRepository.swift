@@ -6,7 +6,7 @@ public final class AnchorRepository: Sendable {
 
     public init(terms: [AnchorTerm]) {
         self.terms = terms
-        self.termsById = Dictionary(uniqueKeysWithValues: terms.map { ($0.id, $0) })
+        self.termsById = Dictionary(terms.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
     }
 
     public static func bundled() throws -> AnchorRepository {
@@ -27,7 +27,13 @@ public final class AnchorRepository: Sendable {
     }
 
     public func validateRelationships() throws {
+        var seenIds = Set<String>()
+
         for term in terms {
+            guard seenIds.insert(term.id).inserted else {
+                throw AnchorRepositoryError.duplicateTermId(term.id)
+            }
+
             for relatedId in term.relatedIds where termsById[relatedId] == nil {
                 throw AnchorRepositoryError.invalidRelatedId(termId: term.id, relatedId: relatedId)
             }

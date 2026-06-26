@@ -22,4 +22,31 @@ final class AnchorRepositoryTests: XCTestCase {
         XCTAssertEqual(repository.term(id: "loss-aversion")?.title, "损失厌恶")
         XCTAssertNil(repository.term(id: "missing-id"))
     }
+
+    func testValidateRelationshipsThrowsForDuplicateTermIds() throws {
+        let repository = AnchorRepository(terms: [
+            makeTerm(id: "duplicate"),
+            makeTerm(id: "duplicate")
+        ])
+
+        XCTAssertThrowsError(try repository.validateRelationships()) { error in
+            XCTAssertEqual(error as? AnchorRepositoryError, .duplicateTermId("duplicate"))
+        }
+    }
+
+    private func makeTerm(id: String) -> AnchorTerm {
+        AnchorTerm(
+            id: id,
+            title: "Test Term",
+            discipline: .psychology,
+            topics: [],
+            summary: "Summary",
+            explanation: [],
+            example: "Example",
+            misconception: "Misconception",
+            useCases: [],
+            relatedIds: [],
+            paths: []
+        )
+    }
 }
