@@ -45,7 +45,7 @@ struct TermDetailView: View {
                         .font(.body)
                 }
 
-                DetailSection(title: "使用场景") {
+                DetailSection(title: "适用场景") {
                     FlowLayout(spacing: 8) {
                         ForEach(term.useCases, id: \.self) { useCase in
                             Text(useCase)
@@ -59,7 +59,7 @@ struct TermDetailView: View {
 
                 RelatedGraphView(term: term, repository: repository, libraryStore: libraryStore)
 
-                DetailSection(title: "学习路径") {
+                DetailSection(title: "继续探索") {
                     if term.paths.isEmpty {
                         ContentUnavailableView(
                             "暂无路径",

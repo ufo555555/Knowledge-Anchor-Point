@@ -16,7 +16,7 @@ struct RelatedGraphView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
-            Text("关联锚点")
+            Text("相关锚点")
                 .font(.headline)
 
             VStack(spacing: 12) {
@@ -31,7 +31,7 @@ struct RelatedGraphView: View {
 
                 if relatedTerms.isEmpty {
                     ContentUnavailableView(
-                        "暂无关联锚点",
+                        "暂无相关锚点",
                         systemImage: "point.3.connected.trianglepath.dotted",
                         description: Text("继续探索后，这里会展示相关概念。")
                     )
