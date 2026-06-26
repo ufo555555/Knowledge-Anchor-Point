@@ -23,6 +23,43 @@ final class AnchorRepositoryTests: XCTestCase {
         XCTAssertNil(repository.term(id: "missing-id"))
     }
 
+    func testTermsCanBeFilteredByDiscipline() throws {
+        let repository = try AnchorRepository.bundled()
+
+        let economicsTerms = repository.terms(in: .economics)
+        let psychologyTerms = repository.terms(in: .psychology)
+
+        XCTAssertTrue(economicsTerms.contains { $0.id == "loss-aversion" })
+        XCTAssertTrue(psychologyTerms.contains { $0.id == "cognitive-dissonance" })
+        XCTAssertFalse(psychologyTerms.contains { $0.id == "loss-aversion" })
+    }
+
+    func testTermsCanBeFilteredByTopic() throws {
+        let repository = try AnchorRepository.bundled()
+
+        let behavioralTerms = repository.terms(matchingTopic: "行为经济学")
+
+        XCTAssertTrue(behavioralTerms.contains { $0.id == "loss-aversion" })
+        XCTAssertTrue(behavioralTerms.contains { $0.id == "prospect-theory" })
+    }
+
+    func testSearchMatchesTitleTopicsAndSummary() throws {
+        let repository = try AnchorRepository.bundled()
+
+        XCTAssertEqual(repository.search("损失").first?.id, "loss-aversion")
+        XCTAssertTrue(repository.search("行为经济学").contains { $0.id == "prospect-theory" })
+        XCTAssertTrue(repository.search("支持自己原有观点").contains { $0.id == "confirmation-bias" })
+        XCTAssertTrue(repository.search("not-present").isEmpty)
+    }
+
+    func testRelatedTermsResolveInOriginalOrder() throws {
+        let repository = try AnchorRepository.bundled()
+
+        let related = repository.relatedTerms(for: "loss-aversion")
+
+        XCTAssertEqual(related.map(\.id), ["prospect-theory", "endowment-effect", "sunk-cost-fallacy"])
+    }
+
     func testValidateRelationshipsThrowsForDuplicateTermIds() throws {
         let repository = AnchorRepository(terms: [
             makeTerm(id: "duplicate"),

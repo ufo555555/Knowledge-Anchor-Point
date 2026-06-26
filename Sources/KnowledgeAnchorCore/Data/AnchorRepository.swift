@@ -26,6 +26,44 @@ public final class AnchorRepository: Sendable {
         termsById[id]
     }
 
+    public func terms(in discipline: Discipline) -> [AnchorTerm] {
+        terms.filter { $0.discipline == discipline }
+    }
+
+    public func terms(matchingTopic topic: String) -> [AnchorTerm] {
+        let normalizedTopic = normalize(topic)
+
+        guard !normalizedTopic.isEmpty else {
+            return []
+        }
+
+        return terms.filter { term in
+            term.topics.contains { normalize($0) == normalizedTopic }
+        }
+    }
+
+    public func search(_ query: String) -> [AnchorTerm] {
+        let normalizedQuery = normalize(query)
+
+        guard !normalizedQuery.isEmpty else {
+            return []
+        }
+
+        return terms.filter { term in
+            normalize(term.title).contains(normalizedQuery)
+                || normalize(term.summary).contains(normalizedQuery)
+                || term.topics.contains { normalize($0).contains(normalizedQuery) }
+        }
+    }
+
+    public func relatedTerms(for termId: String) -> [AnchorTerm] {
+        guard let term = termsById[termId] else {
+            return []
+        }
+
+        return term.relatedIds.compactMap { termsById[$0] }
+    }
+
     public func validateRelationships() throws {
         var seenIds = Set<String>()
 
@@ -46,5 +84,9 @@ public final class AnchorRepository: Sendable {
                 }
             }
         }
+    }
+
+    private func normalize(_ value: String) -> String {
+        value.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
     }
 }
