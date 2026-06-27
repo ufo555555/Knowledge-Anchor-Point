@@ -27,76 +27,87 @@ struct TermDetailView: View {
     }
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 24) {
-                header
+        ZStack {
+            ParchmentBackground()
 
-                DetailSection(title: "一句话定义") {
-                    Text(term.summary)
-                        .font(.body)
-                }
+            ScrollView {
+                VStack(alignment: .leading, spacing: 18) {
+                    header
 
-                DetailSection(title: "详细解释") {
-                    VStack(alignment: .leading, spacing: 12) {
-                        ForEach(Array(term.explanation.enumerated()), id: \.offset) { _, paragraph in
-                            Text(paragraph)
-                                .font(.body)
-                                .lineSpacing(3)
-                        }
+                    DetailSection(title: "一句话定义", systemImage: "quote.opening") {
+                        Text(term.summary)
+                            .font(.body.weight(.medium))
+                            .lineSpacing(4)
                     }
-                }
 
-                DetailSection(title: "现实例子") {
-                    Text(term.example)
-                        .font(.body)
-                }
-
-                DetailSection(title: "常见误解") {
-                    Text(term.misconception)
-                        .font(.body)
-                }
-
-                DetailSection(title: "适用场景") {
-                    FlowLayout(spacing: 8) {
-                        ForEach(term.useCases, id: \.self) { useCase in
-                            Text(useCase)
-                                .font(.subheadline)
-                                .lineLimit(2)
-                                .fixedSize(horizontal: false, vertical: true)
-                                .padding(.horizontal, 12)
-                                .padding(.vertical, 8)
-                                .background(.thinMaterial, in: Capsule())
-                        }
-                    }
-                }
-
-                RelatedGraphView(
-                    term: term,
-                    repository: repository,
-                    libraryStore: libraryStore,
-                    navigationTrail: navigationTrail
-                )
-
-                DetailSection(title: "继续探索") {
-                    if term.paths.isEmpty {
-                        ContentUnavailableView(
-                            "暂无路径",
-                            systemImage: "point.3.connected.trianglepath.dotted",
-                            description: Text("这个锚点还没有关联学习路径。")
-                        )
-                    } else {
+                    DetailSection(title: "详细解释", systemImage: "book.pages") {
                         VStack(alignment: .leading, spacing: 12) {
-                            ForEach(Array(term.paths.enumerated()), id: \.offset) { index, path in
-                                PathRow(index: index + 1, termIds: path, repository: repository)
+                            ForEach(Array(term.explanation.enumerated()), id: \.offset) { _, paragraph in
+                                Text(paragraph)
+                                    .font(.body)
+                                    .lineSpacing(4)
+                            }
+                        }
+                    }
+
+                    DetailSection(title: "现实例子", systemImage: "lightbulb") {
+                        Text(term.example)
+                            .font(.body)
+                            .lineSpacing(4)
+                    }
+
+                    DetailSection(title: "常见误解", systemImage: "exclamationmark.triangle") {
+                        Text(term.misconception)
+                            .font(.body)
+                            .lineSpacing(4)
+                    }
+
+                    DetailSection(title: "适用场景", systemImage: "pin") {
+                        FlowLayout(spacing: 8) {
+                            ForEach(term.useCases, id: \.self) { useCase in
+                                Text(useCase)
+                                    .font(.subheadline.weight(.medium))
+                                    .foregroundStyle(KATheme.ink.opacity(0.76))
+                                    .lineLimit(2)
+                                    .fixedSize(horizontal: false, vertical: true)
+                                    .padding(.horizontal, 12)
+                                    .padding(.vertical, 8)
+                                    .background(KATheme.paperDeep.opacity(0.45), in: Capsule())
+                            }
+                        }
+                    }
+
+                    RelatedGraphView(
+                        term: term,
+                        repository: repository,
+                        libraryStore: libraryStore,
+                        navigationTrail: navigationTrail
+                    )
+
+                    DetailSection(title: "继续探索", systemImage: "arrow.triangle.branch") {
+                        if term.paths.isEmpty {
+                            EmptySketchCard(
+                                systemImage: "point.3.connected.trianglepath.dotted",
+                                title: "暂无路径",
+                                message: "这个锚点还没有关联学习路径。"
+                            )
+                        } else {
+                            VStack(alignment: .leading, spacing: 12) {
+                                ForEach(Array(term.paths.enumerated()), id: \.offset) { index, path in
+                                    PathRow(index: index + 1, termIds: path, repository: repository)
+                                }
                             }
                         }
                     }
                 }
+                .padding(20)
+                .padding(.bottom, 16)
             }
-            .padding(20)
         }
         .navigationTitle(term.title)
         .navigationBarTitleDisplayMode(.inline)
+        .scrollContentBackground(.hidden)
+        .toolbarBackground(.hidden, for: .navigationBar)
         .onAppear {
             libraryStore.recordRecent(term.id)
             isFavorite = libraryStore.isFavorite(term.id)
@@ -108,6 +119,7 @@ struct TermDetailView: View {
                     isFavorite = libraryStore.isFavorite(term.id)
                 } label: {
                     Image(systemName: isFavorite ? "bookmark.fill" : "bookmark")
+                        .foregroundStyle(isFavorite ? KATheme.sun : KATheme.anchorBlue)
                 }
                 .accessibilityLabel(isFavorite ? "取消收藏" : "收藏")
             }
@@ -116,60 +128,83 @@ struct TermDetailView: View {
 
     private var header: some View {
         VStack(alignment: .leading, spacing: 14) {
+            HStack {
+                Image(systemName: "anchor")
+                    .font(.title.bold())
+                    .foregroundStyle(KATheme.anchorBlue)
+                    .frame(width: 54, height: 54)
+                    .background(KATheme.washedBlue.opacity(0.42), in: Circle())
+
+                Spacer()
+
+                if isFavorite {
+                    Label("已收藏", systemImage: "bookmark.fill")
+                        .font(.caption.weight(.semibold))
+                        .foregroundStyle(KATheme.sun)
+                        .padding(.horizontal, 10)
+                        .padding(.vertical, 7)
+                        .background(KATheme.sun.opacity(0.12), in: Capsule())
+                }
+            }
+
             Text(term.title)
-                .font(.largeTitle.bold())
+                .font(.system(size: 38, weight: .black, design: .rounded))
+                .foregroundStyle(KATheme.anchorBlue)
+                .lineLimit(3)
+                .minimumScaleFactor(0.76)
 
             HStack(spacing: 10) {
                 Text(term.discipline.displayName)
                     .font(.caption.weight(.semibold))
                     .padding(.horizontal, 10)
                     .padding(.vertical, 6)
-                    .background(.blue.opacity(0.12), in: Capsule())
-                    .foregroundStyle(.blue)
-
-                if isFavorite {
-                    Label("已收藏", systemImage: "bookmark.fill")
-                        .font(.caption.weight(.semibold))
-                        .foregroundStyle(.secondary)
-                }
+                    .background(KATheme.color(for: term.discipline).opacity(0.14), in: Capsule())
+                    .foregroundStyle(KATheme.color(for: term.discipline))
             }
 
             if term.topics.isEmpty == false {
                 FlowLayout(spacing: 8) {
                     ForEach(term.topics, id: \.self) { topic in
                         Text(topic)
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
+                            .font(.caption.weight(.medium))
+                            .foregroundStyle(KATheme.ink.opacity(0.68))
                             .lineLimit(2)
                             .fixedSize(horizontal: false, vertical: true)
                             .padding(.horizontal, 10)
                             .padding(.vertical, 6)
-                            .background(.secondary.opacity(0.10), in: Capsule())
+                            .background(Color.white.opacity(0.52), in: Capsule())
                     }
                 }
             }
         }
+        .padding(20)
         .frame(maxWidth: .infinity, alignment: .leading)
+        .parchmentCard(radius: 24, fill: Color(red: 1.00, green: 0.97, blue: 0.88).opacity(0.76))
     }
 }
 
 private struct DetailSection<Content: View>: View {
     let title: String
+    let systemImage: String
     let content: Content
 
-    init(title: String, @ViewBuilder content: () -> Content) {
+    init(title: String, systemImage: String, @ViewBuilder content: () -> Content) {
         self.title = title
+        self.systemImage = systemImage
         self.content = content()
     }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            Text(title)
-                .font(.headline)
+        VStack(alignment: .leading, spacing: 12) {
+            Label(title, systemImage: systemImage)
+                .font(.headline.weight(.bold))
+                .foregroundStyle(KATheme.ink)
             content
-                .foregroundStyle(.primary)
+                .foregroundStyle(KATheme.ink.opacity(0.82))
         }
+        .padding(16)
         .frame(maxWidth: .infinity, alignment: .leading)
+        .parchmentCard(radius: 18, fill: Color.white.opacity(0.64))
     }
 }
 
@@ -182,25 +217,26 @@ private struct PathRow: View {
         VStack(alignment: .leading, spacing: 8) {
             Text("路径 \(index)")
                 .font(.subheadline.weight(.semibold))
-                .foregroundStyle(.secondary)
+                .foregroundStyle(KATheme.ink.opacity(0.58))
 
             FlowLayout(spacing: 8) {
                 ForEach(Array(termIds.enumerated()), id: \.offset) { offset, termId in
                     HStack(spacing: 8) {
                         Text(title(for: termId))
                             .font(.subheadline)
+                            .foregroundStyle(KATheme.ink)
                             .lineLimit(2)
                             .fixedSize(horizontal: false, vertical: true)
 
                         if offset < termIds.count - 1 {
                             Image(systemName: "chevron.right")
                                 .font(.caption.weight(.semibold))
-                                .foregroundStyle(.secondary)
+                                .foregroundStyle(KATheme.anchorBlue.opacity(0.56))
                         }
                     }
                     .padding(.horizontal, 10)
                     .padding(.vertical, 8)
-                    .background(.thinMaterial, in: Capsule())
+                    .background(KATheme.paperDeep.opacity(0.42), in: Capsule())
                 }
             }
         }

@@ -3,7 +3,10 @@
     "id": "loss-aversion",
     "title": "损失厌恶",
     "discipline": "economics",
-    "topics": ["行为经济学", "决策"],
+    "topics": [
+      "行为经济学",
+      "决策"
+    ],
     "summary": "人们对损失的痛苦通常大于获得同等收益的快乐。",
     "explanation": [
       "损失厌恶描述的是人在面对收益和损失时并不完全对称。相同金额的损失通常比相同金额的获得更能影响人的情绪和选择。",
@@ -11,18 +14,37 @@
     ],
     "example": "投资者亏损后迟迟不愿卖出股票，因为确认亏损带来的痛苦强过重新配置资金的理性收益。",
     "misconception": "损失厌恶不是单纯害怕风险，而是对损失本身赋予更高心理权重。",
-    "useCases": ["投资决策", "产品定价", "谈判", "个人选择"],
-    "relatedIds": ["prospect-theory", "endowment-effect", "sunk-cost-fallacy"],
+    "useCases": [
+      "投资决策",
+      "产品定价",
+      "谈判",
+      "个人选择"
+    ],
+    "relatedIds": [
+      "prospect-theory",
+      "endowment-effect",
+      "sunk-cost-fallacy"
+    ],
     "paths": [
-      ["loss-aversion", "endowment-effect", "prospect-theory"],
-      ["loss-aversion", "sunk-cost-fallacy"]
+      [
+        "loss-aversion",
+        "endowment-effect",
+        "prospect-theory"
+      ],
+      [
+        "loss-aversion",
+        "sunk-cost-fallacy"
+      ]
     ]
   },
   {
     "id": "prospect-theory",
     "title": "前景理论",
     "discipline": "economics",
-    "topics": ["行为经济学", "决策"],
+    "topics": [
+      "行为经济学",
+      "决策"
+    ],
     "summary": "人们会根据参考点评估收益和损失，而不是只看最终财富水平。",
     "explanation": [
       "前景理论认为，人在不确定情境下的决策会受到参考点、损失厌恶和概率权重的影响。",
@@ -30,17 +52,32 @@
     ],
     "example": "同样是获得 100 元，如果一个人原本预期获得 200 元，他可能感到失落；如果原本预期没有收入，他会感到高兴。",
     "misconception": "前景理论不是说人永远不理性，而是指出人在风险决策中会稳定地偏离传统理性模型。",
-    "useCases": ["投资行为", "保险", "营销", "风险沟通"],
-    "relatedIds": ["loss-aversion", "endowment-effect"],
+    "useCases": [
+      "投资行为",
+      "保险",
+      "营销",
+      "风险沟通"
+    ],
+    "relatedIds": [
+      "loss-aversion",
+      "endowment-effect"
+    ],
     "paths": [
-      ["prospect-theory", "loss-aversion", "endowment-effect"]
+      [
+        "prospect-theory",
+        "loss-aversion",
+        "endowment-effect"
+      ]
     ]
   },
   {
     "id": "endowment-effect",
     "title": "禀赋效应",
     "discipline": "economics",
-    "topics": ["行为经济学", "心理账户"],
+    "topics": [
+      "行为经济学",
+      "心理账户"
+    ],
     "summary": "人们一旦拥有某物，往往会高估它的价值。",
     "explanation": [
       "禀赋效应说明所有权会改变人对物品价值的判断。",
@@ -48,17 +85,32 @@
     ],
     "example": "一个人买到杯子后，愿意出售的价格可能明显高于他原本愿意购买的价格。",
     "misconception": "禀赋效应不是物品真的变得更有价值，而是拥有状态改变了人的主观估值。",
-    "useCases": ["二手交易", "产品试用", "用户留存", "谈判"],
-    "relatedIds": ["loss-aversion", "prospect-theory"],
+    "useCases": [
+      "二手交易",
+      "产品试用",
+      "用户留存",
+      "谈判"
+    ],
+    "relatedIds": [
+      "loss-aversion",
+      "prospect-theory"
+    ],
     "paths": [
-      ["endowment-effect", "loss-aversion", "prospect-theory"]
+      [
+        "endowment-effect",
+        "loss-aversion",
+        "prospect-theory"
+      ]
     ]
   },
   {
     "id": "sunk-cost-fallacy",
     "title": "沉没成本谬误",
     "discipline": "economics",
-    "topics": ["决策", "行为经济学"],
+    "topics": [
+      "决策",
+      "行为经济学"
+    ],
     "summary": "人们会因为已经投入成本而继续坚持不值得的选择。",
     "explanation": [
       "沉没成本是已经发生且无法收回的成本。理性决策应关注未来成本和未来收益。",
@@ -66,17 +118,31 @@
     ],
     "example": "一部电影很难看，但因为票已经买了，观众仍然坚持看完。",
     "misconception": "沉没成本谬误不是说过去经验不重要，而是说无法收回的投入不应单独决定未来选择。",
-    "useCases": ["项目管理", "投资止损", "时间管理", "产品决策"],
-    "relatedIds": ["loss-aversion", "commitment-escalation"],
+    "useCases": [
+      "项目管理",
+      "投资止损",
+      "时间管理",
+      "产品决策"
+    ],
+    "relatedIds": [
+      "loss-aversion",
+      "commitment-escalation"
+    ],
     "paths": [
-      ["sunk-cost-fallacy", "commitment-escalation"]
+      [
+        "sunk-cost-fallacy",
+        "commitment-escalation"
+      ]
     ]
   },
   {
     "id": "commitment-escalation",
     "title": "承诺升级",
     "discipline": "psychology",
-    "topics": ["社会心理", "决策"],
+    "topics": [
+      "社会心理",
+      "决策"
+    ],
     "summary": "人在公开承诺后，可能会为了保持一致而加码错误选择。",
     "explanation": [
       "承诺升级指人在已经投入资源或公开表态后，即使证据变差，也继续强化原有决定。",
@@ -84,18 +150,35 @@
     ],
     "example": "团队负责人公开支持某个项目后，即使数据持续变差，也继续追加预算以证明自己最初判断正确。",
     "misconception": "承诺升级不是坚持本身有问题，而是在新证据表明方向错误时仍然拒绝调整。",
-    "useCases": ["组织决策", "项目复盘", "谈判", "个人目标管理"],
-    "relatedIds": ["sunk-cost-fallacy", "cognitive-dissonance"],
+    "useCases": [
+      "组织决策",
+      "项目复盘",
+      "谈判",
+      "个人目标管理"
+    ],
+    "relatedIds": [
+      "sunk-cost-fallacy",
+      "cognitive-dissonance"
+    ],
     "paths": [
-      ["commitment-escalation", "sunk-cost-fallacy"],
-      ["commitment-escalation", "cognitive-dissonance"]
+      [
+        "commitment-escalation",
+        "sunk-cost-fallacy"
+      ],
+      [
+        "commitment-escalation",
+        "cognitive-dissonance"
+      ]
     ]
   },
   {
     "id": "cognitive-dissonance",
     "title": "认知失调",
     "discipline": "psychology",
-    "topics": ["社会心理", "自我认知"],
+    "topics": [
+      "社会心理",
+      "自我认知"
+    ],
     "summary": "当行为、信念或态度互相冲突时，人会感到不适并试图恢复一致。",
     "explanation": [
       "认知失调强调人会主动降低内在冲突带来的心理不适。",
@@ -103,17 +186,31 @@
     ],
     "example": "一个重视健康的人长期熬夜，可能会告诉自己工作特殊、以后会补回来，以缓解冲突感。",
     "misconception": "认知失调不是普通纠结，而是自我形象、行为和信念之间出现了需要被解释的冲突。",
-    "useCases": ["习惯改变", "品牌选择", "组织行为", "自我反思"],
-    "relatedIds": ["commitment-escalation", "confirmation-bias"],
+    "useCases": [
+      "习惯改变",
+      "品牌选择",
+      "组织行为",
+      "自我反思"
+    ],
+    "relatedIds": [
+      "commitment-escalation",
+      "confirmation-bias"
+    ],
     "paths": [
-      ["cognitive-dissonance", "confirmation-bias"]
+      [
+        "cognitive-dissonance",
+        "confirmation-bias"
+      ]
     ]
   },
   {
     "id": "confirmation-bias",
     "title": "确认偏误",
     "discipline": "psychology",
-    "topics": ["认知偏差", "判断"],
+    "topics": [
+      "认知偏差",
+      "判断"
+    ],
     "summary": "人们更容易寻找、相信和记住支持自己原有观点的信息。",
     "explanation": [
       "确认偏误会让人对同一组事实做出选择性解读。",
@@ -121,10 +218,7442 @@
     ],
     "example": "投资者看好某家公司后，更愿意阅读利好分析，而忽略财务风险和竞争压力。",
     "misconception": "确认偏误不是只有固执的人才有，它是普通人在信息处理中的常见倾向。",
-    "useCases": ["投资研究", "学习", "团队讨论", "媒体识读"],
-    "relatedIds": ["cognitive-dissonance"],
+    "useCases": [
+      "投资研究",
+      "学习",
+      "团队讨论",
+      "媒体识读"
+    ],
+    "relatedIds": [
+      "cognitive-dissonance"
+    ],
     "paths": [
-      ["confirmation-bias", "cognitive-dissonance"]
+      [
+        "confirmation-bias",
+        "cognitive-dissonance"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-001",
+    "title": "锚定效应",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "人会过度依赖最先接触到的信息，并让后续判断围绕这个参照点调整。",
+    "explanation": [
+      "锚定效应指的是：人会过度依赖最先接触到的信息，并让后续判断围绕这个参照点调整。",
+      "理解锚定效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "锚定效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-002",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-001",
+        "psychology-002"
+      ],
+      [
+        "psychology-001",
+        "psychology-002",
+        "confirmation-bias"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-002",
+    "title": "可得性启发",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "人会根据容易想起的例子判断事件概率，而不是根据完整数据。",
+    "explanation": [
+      "可得性启发指的是：人会根据容易想起的例子判断事件概率，而不是根据完整数据。",
+      "理解可得性启发时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "可得性启发不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-001",
+      "psychology-003",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-002",
+        "psychology-001"
+      ],
+      [
+        "psychology-002",
+        "psychology-001",
+        "psychology-003"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-003",
+    "title": "代表性启发",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "人会用表面相似度判断某事属于哪一类，从而忽略基础概率。",
+    "explanation": [
+      "代表性启发指的是：人会用表面相似度判断某事属于哪一类，从而忽略基础概率。",
+      "理解代表性启发时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "代表性启发不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-002",
+      "psychology-004",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-003",
+        "psychology-002"
+      ],
+      [
+        "psychology-003",
+        "psychology-002",
+        "psychology-004"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-004",
+    "title": "光环效应",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "对一个人的单一正面印象会扩散到对其其他方面的评价。",
+    "explanation": [
+      "光环效应指的是：对一个人的单一正面印象会扩散到对其其他方面的评价。",
+      "理解光环效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "光环效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-003",
+      "psychology-005",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-004",
+        "psychology-003"
+      ],
+      [
+        "psychology-004",
+        "psychology-003",
+        "psychology-005"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-005",
+    "title": "基本归因错误",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "人在解释他人行为时倾向高估性格因素，低估情境压力。",
+    "explanation": [
+      "基本归因错误指的是：人在解释他人行为时倾向高估性格因素，低估情境压力。",
+      "理解基本归因错误时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "基本归因错误不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-004",
+      "psychology-006",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-005",
+        "psychology-004"
+      ],
+      [
+        "psychology-005",
+        "psychology-004",
+        "psychology-006"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-006",
+    "title": "自利性偏差",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "人会把成功归因于自己，把失败归因于外部条件。",
+    "explanation": [
+      "自利性偏差指的是：人会把成功归因于自己，把失败归因于外部条件。",
+      "理解自利性偏差时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "自利性偏差不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-005",
+      "psychology-007",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-006",
+        "psychology-005"
+      ],
+      [
+        "psychology-006",
+        "psychology-005",
+        "psychology-007"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-007",
+    "title": "达克效应",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "能力不足者可能因为缺少判断能力而高估自己的水平。",
+    "explanation": [
+      "达克效应指的是：能力不足者可能因为缺少判断能力而高估自己的水平。",
+      "理解达克效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "达克效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-006",
+      "psychology-008",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-007",
+        "psychology-006"
+      ],
+      [
+        "psychology-007",
+        "psychology-006",
+        "psychology-008"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-008",
+    "title": "从众效应",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "个体会因为群体压力或归属需求而调整判断和行为。",
+    "explanation": [
+      "从众效应指的是：个体会因为群体压力或归属需求而调整判断和行为。",
+      "理解从众效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "从众效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-007",
+      "psychology-009",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-008",
+        "psychology-007"
+      ],
+      [
+        "psychology-008",
+        "psychology-007",
+        "psychology-009"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-009",
+    "title": "旁观者效应",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "在场人数越多，个人主动提供帮助的可能性反而可能下降。",
+    "explanation": [
+      "旁观者效应指的是：在场人数越多，个人主动提供帮助的可能性反而可能下降。",
+      "理解旁观者效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "旁观者效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-008",
+      "psychology-010",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-009",
+        "psychology-008"
+      ],
+      [
+        "psychology-009",
+        "psychology-008",
+        "psychology-010"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-010",
+    "title": "认知负荷",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "工作记忆资源有限，信息过多会降低理解、判断和执行质量。",
+    "explanation": [
+      "认知负荷指的是：工作记忆资源有限，信息过多会降低理解、判断和执行质量。",
+      "理解认知负荷时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "认知负荷不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-009",
+      "psychology-011",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-010",
+        "psychology-009"
+      ],
+      [
+        "psychology-010",
+        "psychology-009",
+        "psychology-011"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-011",
+    "title": "选择悖论",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "选择太多时，人反而可能更难决策并对结果更不满意。",
+    "explanation": [
+      "选择悖论指的是：选择太多时，人反而可能更难决策并对结果更不满意。",
+      "理解选择悖论时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "选择悖论不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-010",
+      "psychology-012",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-011",
+        "psychology-010"
+      ],
+      [
+        "psychology-011",
+        "psychology-010",
+        "psychology-012"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-012",
+    "title": "峰终定律",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "人对一段体验的记忆主要受高峰时刻和结束时刻影响。",
+    "explanation": [
+      "峰终定律指的是：人对一段体验的记忆主要受高峰时刻和结束时刻影响。",
+      "理解峰终定律时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "峰终定律不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-011",
+      "psychology-013",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-012",
+        "psychology-011"
+      ],
+      [
+        "psychology-012",
+        "psychology-011",
+        "psychology-013"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-013",
+    "title": "蔡格尼克效应",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "未完成的任务比已完成任务更容易留在记忆和注意中。",
+    "explanation": [
+      "蔡格尼克效应指的是：未完成的任务比已完成任务更容易留在记忆和注意中。",
+      "理解蔡格尼克效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "蔡格尼克效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-012",
+      "psychology-014",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-013",
+        "psychology-012"
+      ],
+      [
+        "psychology-013",
+        "psychology-012",
+        "psychology-014"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-014",
+    "title": "习得性无助",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "长期经历不可控失败后，人可能放弃尝试改变处境。",
+    "explanation": [
+      "习得性无助指的是：长期经历不可控失败后，人可能放弃尝试改变处境。",
+      "理解习得性无助时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "习得性无助不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-013",
+      "psychology-015",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-014",
+        "psychology-013"
+      ],
+      [
+        "psychology-014",
+        "psychology-013",
+        "psychology-015"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-015",
+    "title": "内隐记忆",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "过去经验会在无意识层面影响当前判断和行为。",
+    "explanation": [
+      "内隐记忆指的是：过去经验会在无意识层面影响当前判断和行为。",
+      "理解内隐记忆时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "内隐记忆不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-014",
+      "psychology-016",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-015",
+        "psychology-014"
+      ],
+      [
+        "psychology-015",
+        "psychology-014",
+        "psychology-016"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-016",
+    "title": "情绪感染",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "人的情绪会通过表情、语气和互动在群体中传播。",
+    "explanation": [
+      "情绪感染指的是：人的情绪会通过表情、语气和互动在群体中传播。",
+      "理解情绪感染时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "情绪感染不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-015",
+      "psychology-017",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-016",
+        "psychology-015"
+      ],
+      [
+        "psychology-016",
+        "psychology-015",
+        "psychology-017"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-017",
+    "title": "投射效应",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "人会把自己的想法、偏好或动机投射到别人身上。",
+    "explanation": [
+      "投射效应指的是：人会把自己的想法、偏好或动机投射到别人身上。",
+      "理解投射效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "投射效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-016",
+      "psychology-018",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-017",
+        "psychology-016"
+      ],
+      [
+        "psychology-017",
+        "psychology-016",
+        "psychology-018"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-018",
+    "title": "自我实现预言",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "某种预期会改变行为，最终让预期更可能成真。",
+    "explanation": [
+      "自我实现预言指的是：某种预期会改变行为，最终让预期更可能成真。",
+      "理解自我实现预言时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "自我实现预言不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-017",
+      "psychology-019",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-018",
+        "psychology-017"
+      ],
+      [
+        "psychology-018",
+        "psychology-017",
+        "psychology-019"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-019",
+    "title": "心理账户",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "人会把金钱按来源或用途分到不同心理账户中分别对待。",
+    "explanation": [
+      "心理账户指的是：人会把金钱按来源或用途分到不同心理账户中分别对待。",
+      "理解心理账户时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "心理账户不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-018",
+      "psychology-020",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-019",
+        "psychology-018"
+      ],
+      [
+        "psychology-019",
+        "psychology-018",
+        "psychology-020"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-020",
+    "title": "控制错觉",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "人在随机或复杂情境中可能高估自己对结果的控制力。",
+    "explanation": [
+      "控制错觉指的是：人在随机或复杂情境中可能高估自己对结果的控制力。",
+      "理解控制错觉时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "控制错觉不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-019",
+      "psychology-021",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-020",
+        "psychology-019"
+      ],
+      [
+        "psychology-020",
+        "psychology-019",
+        "psychology-021"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-021",
+    "title": "后见之明偏差",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "结果发生后，人会觉得自己早就知道它会发生。",
+    "explanation": [
+      "后见之明偏差指的是：结果发生后，人会觉得自己早就知道它会发生。",
+      "理解后见之明偏差时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "后见之明偏差不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-020",
+      "psychology-022",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-021",
+        "psychology-020"
+      ],
+      [
+        "psychology-021",
+        "psychology-020",
+        "psychology-022"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-022",
+    "title": "规划谬误",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "人常低估完成任务所需时间、成本和阻力。",
+    "explanation": [
+      "规划谬误指的是：人常低估完成任务所需时间、成本和阻力。",
+      "理解规划谬误时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "规划谬误不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-021",
+      "psychology-023",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-022",
+        "psychology-021"
+      ],
+      [
+        "psychology-022",
+        "psychology-021",
+        "psychology-023"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-023",
+    "title": "近因效应",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "最近出现的信息会对人的记忆和判断产生更大影响。",
+    "explanation": [
+      "近因效应指的是：最近出现的信息会对人的记忆和判断产生更大影响。",
+      "理解近因效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "近因效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-022",
+      "psychology-024",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-023",
+        "psychology-022"
+      ],
+      [
+        "psychology-023",
+        "psychology-022",
+        "psychology-024"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-024",
+    "title": "首因效应",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "最先获得的信息会显著影响后续印象和评价。",
+    "explanation": [
+      "首因效应指的是：最先获得的信息会显著影响后续印象和评价。",
+      "理解首因效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "首因效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-023",
+      "psychology-025",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-024",
+        "psychology-023"
+      ],
+      [
+        "psychology-024",
+        "psychology-023",
+        "psychology-025"
+      ]
+    ]
+  },
+  {
+    "id": "psychology-025",
+    "title": "心理安全感",
+    "discipline": "psychology",
+    "topics": [
+      "认知心理",
+      "心理学"
+    ],
+    "summary": "成员相信表达问题和不同意见不会被惩罚或羞辱。",
+    "explanation": [
+      "心理安全感指的是：成员相信表达问题和不同意见不会被惩罚或羞辱。",
+      "理解心理安全感时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "个人在学习、沟通或决策中遇到类似情境时，可以用它检查自己的判断是否被心理机制影响。",
+    "misconception": "心理安全感不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "自我反思",
+      "学习方法",
+      "行为改变",
+      "沟通判断"
+    ],
+    "relatedIds": [
+      "psychology-024",
+      "confirmation-bias"
+    ],
+    "paths": [
+      [
+        "psychology-025",
+        "psychology-024"
+      ],
+      [
+        "psychology-025",
+        "psychology-024",
+        "confirmation-bias"
+      ]
+    ]
+  },
+  {
+    "id": "economics-001",
+    "title": "机会成本",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "选择某个方案时放弃的最佳替代方案就是机会成本。",
+    "explanation": [
+      "机会成本指的是：选择某个方案时放弃的最佳替代方案就是机会成本。",
+      "理解机会成本时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "机会成本不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-002",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-001",
+        "economics-002"
+      ],
+      [
+        "economics-001",
+        "economics-002",
+        "loss-aversion"
+      ]
+    ]
+  },
+  {
+    "id": "economics-002",
+    "title": "边际效用",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "额外增加一单位消费或行动所带来的新增满足感。",
+    "explanation": [
+      "边际效用指的是：额外增加一单位消费或行动所带来的新增满足感。",
+      "理解边际效用时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "边际效用不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-001",
+      "economics-003",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-002",
+        "economics-001"
+      ],
+      [
+        "economics-002",
+        "economics-001",
+        "economics-003"
+      ]
+    ]
+  },
+  {
+    "id": "economics-003",
+    "title": "边际成本",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "额外生产或执行一单位行为所增加的成本。",
+    "explanation": [
+      "边际成本指的是：额外生产或执行一单位行为所增加的成本。",
+      "理解边际成本时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "边际成本不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-002",
+      "economics-004",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-003",
+        "economics-002"
+      ],
+      [
+        "economics-003",
+        "economics-002",
+        "economics-004"
+      ]
+    ]
+  },
+  {
+    "id": "economics-004",
+    "title": "比较优势",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "即使一方效率全面更高，也应专注机会成本更低的活动。",
+    "explanation": [
+      "比较优势指的是：即使一方效率全面更高，也应专注机会成本更低的活动。",
+      "理解比较优势时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "比较优势不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-003",
+      "economics-005",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-004",
+        "economics-003"
+      ],
+      [
+        "economics-004",
+        "economics-003",
+        "economics-005"
+      ]
+    ]
+  },
+  {
+    "id": "economics-005",
+    "title": "规模经济",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "产量扩大后，平均成本因固定成本摊薄或效率提升而下降。",
+    "explanation": [
+      "规模经济指的是：产量扩大后，平均成本因固定成本摊薄或效率提升而下降。",
+      "理解规模经济时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "规模经济不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-004",
+      "economics-006",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-005",
+        "economics-004"
+      ],
+      [
+        "economics-005",
+        "economics-004",
+        "economics-006"
+      ]
+    ]
+  },
+  {
+    "id": "economics-006",
+    "title": "范围经济",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "同时生产多种产品比单独生产更节省成本。",
+    "explanation": [
+      "范围经济指的是：同时生产多种产品比单独生产更节省成本。",
+      "理解范围经济时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "范围经济不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-005",
+      "economics-007",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-006",
+        "economics-005"
+      ],
+      [
+        "economics-006",
+        "economics-005",
+        "economics-007"
+      ]
+    ]
+  },
+  {
+    "id": "economics-007",
+    "title": "网络效应",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "产品价值会随着使用者数量增加而上升。",
+    "explanation": [
+      "网络效应指的是：产品价值会随着使用者数量增加而上升。",
+      "理解网络效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "网络效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-006",
+      "economics-008",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-007",
+        "economics-006"
+      ],
+      [
+        "economics-007",
+        "economics-006",
+        "economics-008"
+      ]
+    ]
+  },
+  {
+    "id": "economics-008",
+    "title": "外部性",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "一个人的行为给他人带来未被价格反映的成本或收益。",
+    "explanation": [
+      "外部性指的是：一个人的行为给他人带来未被价格反映的成本或收益。",
+      "理解外部性时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "外部性不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-007",
+      "economics-009",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-008",
+        "economics-007"
+      ],
+      [
+        "economics-008",
+        "economics-007",
+        "economics-009"
+      ]
+    ]
+  },
+  {
+    "id": "economics-009",
+    "title": "公共物品",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "具有非排他性和非竞争性的物品容易出现搭便车问题。",
+    "explanation": [
+      "公共物品指的是：具有非排他性和非竞争性的物品容易出现搭便车问题。",
+      "理解公共物品时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "公共物品不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-008",
+      "economics-010",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-009",
+        "economics-008"
+      ],
+      [
+        "economics-009",
+        "economics-008",
+        "economics-010"
+      ]
+    ]
+  },
+  {
+    "id": "economics-010",
+    "title": "信息不对称",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "交易双方掌握的信息不一致，会影响价格和信任。",
+    "explanation": [
+      "信息不对称指的是：交易双方掌握的信息不一致，会影响价格和信任。",
+      "理解信息不对称时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "信息不对称不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-009",
+      "economics-011",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-010",
+        "economics-009"
+      ],
+      [
+        "economics-010",
+        "economics-009",
+        "economics-011"
+      ]
+    ]
+  },
+  {
+    "id": "economics-011",
+    "title": "逆向选择",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "信息不对称会让低质量一方更容易进入市场。",
+    "explanation": [
+      "逆向选择指的是：信息不对称会让低质量一方更容易进入市场。",
+      "理解逆向选择时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "逆向选择不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-010",
+      "economics-012",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-011",
+        "economics-010"
+      ],
+      [
+        "economics-011",
+        "economics-010",
+        "economics-012"
+      ]
+    ]
+  },
+  {
+    "id": "economics-012",
+    "title": "道德风险",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "一方不完全承担后果时，可能采取更高风险行为。",
+    "explanation": [
+      "道德风险指的是：一方不完全承担后果时，可能采取更高风险行为。",
+      "理解道德风险时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "道德风险不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-011",
+      "economics-013",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-012",
+        "economics-011"
+      ],
+      [
+        "economics-012",
+        "economics-011",
+        "economics-013"
+      ]
+    ]
+  },
+  {
+    "id": "economics-013",
+    "title": "价格弹性",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "价格变化引起需求量变化的敏感程度。",
+    "explanation": [
+      "价格弹性指的是：价格变化引起需求量变化的敏感程度。",
+      "理解价格弹性时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "价格弹性不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-012",
+      "economics-014",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-013",
+        "economics-012"
+      ],
+      [
+        "economics-013",
+        "economics-012",
+        "economics-014"
+      ]
+    ]
+  },
+  {
+    "id": "economics-014",
+    "title": "收入弹性",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "收入变化引起需求变化的敏感程度。",
+    "explanation": [
+      "收入弹性指的是：收入变化引起需求变化的敏感程度。",
+      "理解收入弹性时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "收入弹性不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-013",
+      "economics-015",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-014",
+        "economics-013"
+      ],
+      [
+        "economics-014",
+        "economics-013",
+        "economics-015"
+      ]
+    ]
+  },
+  {
+    "id": "economics-015",
+    "title": "替代效应",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "某商品价格上升时，消费者会转向相对便宜的替代品。",
+    "explanation": [
+      "替代效应指的是：某商品价格上升时，消费者会转向相对便宜的替代品。",
+      "理解替代效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "替代效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-014",
+      "economics-016",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-015",
+        "economics-014"
+      ],
+      [
+        "economics-015",
+        "economics-014",
+        "economics-016"
+      ]
+    ]
+  },
+  {
+    "id": "economics-016",
+    "title": "收入效应",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "价格变化会改变实际购买力，从而影响消费选择。",
+    "explanation": [
+      "收入效应指的是：价格变化会改变实际购买力，从而影响消费选择。",
+      "理解收入效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "收入效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-015",
+      "economics-017",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-016",
+        "economics-015"
+      ],
+      [
+        "economics-016",
+        "economics-015",
+        "economics-017"
+      ]
+    ]
+  },
+  {
+    "id": "economics-017",
+    "title": "边际收益递减",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "在其他条件不变时，连续增加投入带来的新增产出会下降。",
+    "explanation": [
+      "边际收益递减指的是：在其他条件不变时，连续增加投入带来的新增产出会下降。",
+      "理解边际收益递减时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "边际收益递减不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-016",
+      "economics-018",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-017",
+        "economics-016"
+      ],
+      [
+        "economics-017",
+        "economics-016",
+        "economics-018"
+      ]
+    ]
+  },
+  {
+    "id": "economics-018",
+    "title": "囚徒困境",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "个体理性选择可能导致集体结果变差。",
+    "explanation": [
+      "囚徒困境指的是：个体理性选择可能导致集体结果变差。",
+      "理解囚徒困境时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "囚徒困境不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-017",
+      "economics-019",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-018",
+        "economics-017"
+      ],
+      [
+        "economics-018",
+        "economics-017",
+        "economics-019"
+      ]
+    ]
+  },
+  {
+    "id": "economics-019",
+    "title": "纳什均衡",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "各方在给定他人策略后都没有单方面改变策略的动机。",
+    "explanation": [
+      "纳什均衡指的是：各方在给定他人策略后都没有单方面改变策略的动机。",
+      "理解纳什均衡时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "纳什均衡不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-018",
+      "economics-020",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-019",
+        "economics-018"
+      ],
+      [
+        "economics-019",
+        "economics-018",
+        "economics-020"
+      ]
+    ]
+  },
+  {
+    "id": "economics-020",
+    "title": "拍卖赢家诅咒",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "竞拍赢家可能因为估值过高而付出超过真实价值的价格。",
+    "explanation": [
+      "拍卖赢家诅咒指的是：竞拍赢家可能因为估值过高而付出超过真实价值的价格。",
+      "理解拍卖赢家诅咒时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "拍卖赢家诅咒不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-019",
+      "economics-021",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-020",
+        "economics-019"
+      ],
+      [
+        "economics-020",
+        "economics-019",
+        "economics-021"
+      ]
+    ]
+  },
+  {
+    "id": "economics-021",
+    "title": "柠檬市场",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "低质量产品因信息不对称挤出高质量产品的市场。",
+    "explanation": [
+      "柠檬市场指的是：低质量产品因信息不对称挤出高质量产品的市场。",
+      "理解柠檬市场时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "柠檬市场不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-020",
+      "economics-022",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-021",
+        "economics-020"
+      ],
+      [
+        "economics-021",
+        "economics-020",
+        "economics-022"
+      ]
+    ]
+  },
+  {
+    "id": "economics-022",
+    "title": "路径依赖",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "早期选择会限制后续选项，使系统沿既定方向发展。",
+    "explanation": [
+      "路径依赖指的是：早期选择会限制后续选项，使系统沿既定方向发展。",
+      "理解路径依赖时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "路径依赖不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-021",
+      "economics-023",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-022",
+        "economics-021"
+      ],
+      [
+        "economics-022",
+        "economics-021",
+        "economics-023"
+      ]
+    ]
+  },
+  {
+    "id": "economics-023",
+    "title": "沉没成本",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "已经发生且无法收回的成本，不应决定未来选择。",
+    "explanation": [
+      "沉没成本指的是：已经发生且无法收回的成本，不应决定未来选择。",
+      "理解沉没成本时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "沉没成本不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-022",
+      "economics-024",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-023",
+        "economics-022"
+      ],
+      [
+        "economics-023",
+        "economics-022",
+        "economics-024"
+      ]
+    ]
+  },
+  {
+    "id": "economics-024",
+    "title": "交易成本",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "达成和执行交易过程中产生的搜索、谈判和监督成本。",
+    "explanation": [
+      "交易成本指的是：达成和执行交易过程中产生的搜索、谈判和监督成本。",
+      "理解交易成本时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "交易成本不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-023",
+      "economics-025",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-024",
+        "economics-023"
+      ],
+      [
+        "economics-024",
+        "economics-023",
+        "economics-025"
+      ]
+    ]
+  },
+  {
+    "id": "economics-025",
+    "title": "稀缺性",
+    "discipline": "economics",
+    "topics": [
+      "经济学原理",
+      "经济学"
+    ],
+    "summary": "资源有限而欲望无限，经济问题由此产生。",
+    "explanation": [
+      "稀缺性指的是：资源有限而欲望无限，经济问题由此产生。",
+      "理解稀缺性时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "分析价格、激励或资源分配问题时，可以用它拆解看似复杂的选择。",
+    "misconception": "稀缺性不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "市场分析",
+      "政策理解",
+      "商业判断",
+      "个人决策"
+    ],
+    "relatedIds": [
+      "economics-024",
+      "loss-aversion"
+    ],
+    "paths": [
+      [
+        "economics-025",
+        "economics-024"
+      ],
+      [
+        "economics-025",
+        "economics-024",
+        "loss-aversion"
+      ]
+    ]
+  },
+  {
+    "id": "management-001",
+    "title": "彼得原理",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "人在层级组织中可能晋升到自己无法胜任的位置。",
+    "explanation": [
+      "彼得原理指的是：人在层级组织中可能晋升到自己无法胜任的位置。",
+      "理解彼得原理时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "彼得原理不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-002"
+    ],
+    "paths": [
+      [
+        "management-001",
+        "management-002"
+      ],
+      [
+        "management-001",
+        "management-002"
+      ]
+    ]
+  },
+  {
+    "id": "management-002",
+    "title": "帕金森定律",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "工作会膨胀到占满可用时间。",
+    "explanation": [
+      "帕金森定律指的是：工作会膨胀到占满可用时间。",
+      "理解帕金森定律时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "帕金森定律不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-001",
+      "management-003"
+    ],
+    "paths": [
+      [
+        "management-002",
+        "management-001"
+      ],
+      [
+        "management-002",
+        "management-001",
+        "management-003"
+      ]
+    ]
+  },
+  {
+    "id": "management-003",
+    "title": "二八法则",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "少数关键因素往往贡献多数结果。",
+    "explanation": [
+      "二八法则指的是：少数关键因素往往贡献多数结果。",
+      "理解二八法则时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "二八法则不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-002",
+      "management-004"
+    ],
+    "paths": [
+      [
+        "management-003",
+        "management-002"
+      ],
+      [
+        "management-003",
+        "management-002",
+        "management-004"
+      ]
+    ]
+  },
+  {
+    "id": "management-004",
+    "title": "SMART原则",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "目标应具体、可衡量、可达成、相关且有时限。",
+    "explanation": [
+      "SMART原则指的是：目标应具体、可衡量、可达成、相关且有时限。",
+      "理解SMART原则时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "SMART原则不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-003",
+      "management-005"
+    ],
+    "paths": [
+      [
+        "management-004",
+        "management-003"
+      ],
+      [
+        "management-004",
+        "management-003",
+        "management-005"
+      ]
+    ]
+  },
+  {
+    "id": "management-005",
+    "title": "OKR",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "用目标和关键结果连接方向、优先级和衡量标准。",
+    "explanation": [
+      "OKR指的是：用目标和关键结果连接方向、优先级和衡量标准。",
+      "理解OKR时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "OKR不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-004",
+      "management-006"
+    ],
+    "paths": [
+      [
+        "management-005",
+        "management-004"
+      ],
+      [
+        "management-005",
+        "management-004",
+        "management-006"
+      ]
+    ]
+  },
+  {
+    "id": "management-006",
+    "title": "关键路径法",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "识别决定项目总工期的任务链条。",
+    "explanation": [
+      "关键路径法指的是：识别决定项目总工期的任务链条。",
+      "理解关键路径法时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "关键路径法不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-005",
+      "management-007"
+    ],
+    "paths": [
+      [
+        "management-006",
+        "management-005"
+      ],
+      [
+        "management-006",
+        "management-005",
+        "management-007"
+      ]
+    ]
+  },
+  {
+    "id": "management-007",
+    "title": "责任扩散",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "职责不清时，成员容易认为别人会负责。",
+    "explanation": [
+      "责任扩散指的是：职责不清时，成员容易认为别人会负责。",
+      "理解责任扩散时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "责任扩散不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-006",
+      "management-008"
+    ],
+    "paths": [
+      [
+        "management-007",
+        "management-006"
+      ],
+      [
+        "management-007",
+        "management-006",
+        "management-008"
+      ]
+    ]
+  },
+  {
+    "id": "management-008",
+    "title": "授权原则",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "管理者把决策权和资源交给合适的人以提升效率。",
+    "explanation": [
+      "授权原则指的是：管理者把决策权和资源交给合适的人以提升效率。",
+      "理解授权原则时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "授权原则不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-007",
+      "management-009"
+    ],
+    "paths": [
+      [
+        "management-008",
+        "management-007"
+      ],
+      [
+        "management-008",
+        "management-007",
+        "management-009"
+      ]
+    ]
+  },
+  {
+    "id": "management-009",
+    "title": "反馈回路",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "行动结果反过来影响下一轮行为和决策。",
+    "explanation": [
+      "反馈回路指的是：行动结果反过来影响下一轮行为和决策。",
+      "理解反馈回路时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "反馈回路不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-008",
+      "management-010"
+    ],
+    "paths": [
+      [
+        "management-009",
+        "management-008"
+      ],
+      [
+        "management-009",
+        "management-008",
+        "management-010"
+      ]
+    ]
+  },
+  {
+    "id": "management-010",
+    "title": "组织惯性",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "组织会因流程、利益和文化而难以改变既有做法。",
+    "explanation": [
+      "组织惯性指的是：组织会因流程、利益和文化而难以改变既有做法。",
+      "理解组织惯性时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "组织惯性不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-009",
+      "management-011"
+    ],
+    "paths": [
+      [
+        "management-010",
+        "management-009"
+      ],
+      [
+        "management-010",
+        "management-009",
+        "management-011"
+      ]
+    ]
+  },
+  {
+    "id": "management-011",
+    "title": "科层制",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "通过层级、规则和职责分工维持大规模组织运作。",
+    "explanation": [
+      "科层制指的是：通过层级、规则和职责分工维持大规模组织运作。",
+      "理解科层制时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "科层制不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-010",
+      "management-012"
+    ],
+    "paths": [
+      [
+        "management-011",
+        "management-010"
+      ],
+      [
+        "management-011",
+        "management-010",
+        "management-012"
+      ]
+    ]
+  },
+  {
+    "id": "management-012",
+    "title": "双环学习",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "不仅修正行动，还反思背后的假设和目标。",
+    "explanation": [
+      "双环学习指的是：不仅修正行动，还反思背后的假设和目标。",
+      "理解双环学习时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "双环学习不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-011",
+      "management-013"
+    ],
+    "paths": [
+      [
+        "management-012",
+        "management-011"
+      ],
+      [
+        "management-012",
+        "management-011",
+        "management-013"
+      ]
+    ]
+  },
+  {
+    "id": "management-013",
+    "title": "心理契约",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "员工对组织隐含承诺和期待的主观理解。",
+    "explanation": [
+      "心理契约指的是：员工对组织隐含承诺和期待的主观理解。",
+      "理解心理契约时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "心理契约不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-012",
+      "management-014"
+    ],
+    "paths": [
+      [
+        "management-013",
+        "management-012"
+      ],
+      [
+        "management-013",
+        "management-012",
+        "management-014"
+      ]
+    ]
+  },
+  {
+    "id": "management-014",
+    "title": "变革阻力",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "组织成员因风险、利益或习惯对改变产生抵触。",
+    "explanation": [
+      "变革阻力指的是：组织成员因风险、利益或习惯对改变产生抵触。",
+      "理解变革阻力时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "变革阻力不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-013",
+      "management-015"
+    ],
+    "paths": [
+      [
+        "management-014",
+        "management-013"
+      ],
+      [
+        "management-014",
+        "management-013",
+        "management-015"
+      ]
+    ]
+  },
+  {
+    "id": "management-015",
+    "title": "优先级矩阵",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "按重要性和紧急性区分任务处理顺序。",
+    "explanation": [
+      "优先级矩阵指的是：按重要性和紧急性区分任务处理顺序。",
+      "理解优先级矩阵时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "优先级矩阵不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-014",
+      "management-016"
+    ],
+    "paths": [
+      [
+        "management-015",
+        "management-014"
+      ],
+      [
+        "management-015",
+        "management-014",
+        "management-016"
+      ]
+    ]
+  },
+  {
+    "id": "management-016",
+    "title": "复盘机制",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "系统回顾行动、结果和原因，以改进下一次表现。",
+    "explanation": [
+      "复盘机制指的是：系统回顾行动、结果和原因，以改进下一次表现。",
+      "理解复盘机制时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "复盘机制不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-015",
+      "management-017"
+    ],
+    "paths": [
+      [
+        "management-016",
+        "management-015"
+      ],
+      [
+        "management-016",
+        "management-015",
+        "management-017"
+      ]
+    ]
+  },
+  {
+    "id": "management-017",
+    "title": "最小可行产品",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "用最小功能验证核心假设和真实需求。",
+    "explanation": [
+      "最小可行产品指的是：用最小功能验证核心假设和真实需求。",
+      "理解最小可行产品时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "最小可行产品不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-016",
+      "management-018"
+    ],
+    "paths": [
+      [
+        "management-017",
+        "management-016"
+      ],
+      [
+        "management-017",
+        "management-016",
+        "management-018"
+      ]
+    ]
+  },
+  {
+    "id": "management-018",
+    "title": "瓶颈理论",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "系统产出受最薄弱环节限制，优化应先找瓶颈。",
+    "explanation": [
+      "瓶颈理论指的是：系统产出受最薄弱环节限制，优化应先找瓶颈。",
+      "理解瓶颈理论时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "瓶颈理论不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-017",
+      "management-019"
+    ],
+    "paths": [
+      [
+        "management-018",
+        "management-017"
+      ],
+      [
+        "management-018",
+        "management-017",
+        "management-019"
+      ]
+    ]
+  },
+  {
+    "id": "management-019",
+    "title": "看板方法",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "用可视化流程限制在制品并持续改进交付。",
+    "explanation": [
+      "看板方法指的是：用可视化流程限制在制品并持续改进交付。",
+      "理解看板方法时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "看板方法不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-018",
+      "management-020"
+    ],
+    "paths": [
+      [
+        "management-019",
+        "management-018"
+      ],
+      [
+        "management-019",
+        "management-018",
+        "management-020"
+      ]
+    ]
+  },
+  {
+    "id": "management-020",
+    "title": "敏捷迭代",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "通过短周期反馈持续调整产品和协作。",
+    "explanation": [
+      "敏捷迭代指的是：通过短周期反馈持续调整产品和协作。",
+      "理解敏捷迭代时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "敏捷迭代不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-019",
+      "management-021"
+    ],
+    "paths": [
+      [
+        "management-020",
+        "management-019"
+      ],
+      [
+        "management-020",
+        "management-019",
+        "management-021"
+      ]
+    ]
+  },
+  {
+    "id": "management-021",
+    "title": "利益相关者",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "会影响或被项目影响的个人、团队和组织。",
+    "explanation": [
+      "利益相关者指的是：会影响或被项目影响的个人、团队和组织。",
+      "理解利益相关者时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "利益相关者不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-020",
+      "management-022"
+    ],
+    "paths": [
+      [
+        "management-021",
+        "management-020"
+      ],
+      [
+        "management-021",
+        "management-020",
+        "management-022"
+      ]
+    ]
+  },
+  {
+    "id": "management-022",
+    "title": "组织文化",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "共享价值观和行为规范会塑造成员的日常选择。",
+    "explanation": [
+      "组织文化指的是：共享价值观和行为规范会塑造成员的日常选择。",
+      "理解组织文化时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "组织文化不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-021",
+      "management-023"
+    ],
+    "paths": [
+      [
+        "management-022",
+        "management-021"
+      ],
+      [
+        "management-022",
+        "management-021",
+        "management-023"
+      ]
+    ]
+  },
+  {
+    "id": "management-023",
+    "title": "领导风格",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "领导者影响他人的方式会改变团队动机和执行。",
+    "explanation": [
+      "领导风格指的是：领导者影响他人的方式会改变团队动机和执行。",
+      "理解领导风格时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "领导风格不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-022",
+      "management-024"
+    ],
+    "paths": [
+      [
+        "management-023",
+        "management-022"
+      ],
+      [
+        "management-023",
+        "management-022",
+        "management-024"
+      ]
+    ]
+  },
+  {
+    "id": "management-024",
+    "title": "激励相容",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "制度设计让个人利益与组织目标保持一致。",
+    "explanation": [
+      "激励相容指的是：制度设计让个人利益与组织目标保持一致。",
+      "理解激励相容时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "激励相容不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-023",
+      "management-025"
+    ],
+    "paths": [
+      [
+        "management-024",
+        "management-023"
+      ],
+      [
+        "management-024",
+        "management-023",
+        "management-025"
+      ]
+    ]
+  },
+  {
+    "id": "management-025",
+    "title": "代理问题",
+    "discipline": "management",
+    "topics": [
+      "组织管理",
+      "管理学"
+    ],
+    "summary": "代理人可能因目标不一致而偏离委托人的利益。",
+    "explanation": [
+      "代理问题指的是：代理人可能因目标不一致而偏离委托人的利益。",
+      "理解代理问题时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "团队推进项目或设计制度时，可以用它发现流程、职责和激励中的关键问题。",
+    "misconception": "代理问题不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "团队管理",
+      "组织设计",
+      "项目推进",
+      "领导力"
+    ],
+    "relatedIds": [
+      "management-024"
+    ],
+    "paths": [
+      [
+        "management-025",
+        "management-024"
+      ],
+      [
+        "management-025",
+        "management-024"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-001",
+    "title": "奥卡姆剃刀",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "在解释力相近时，应优先选择假设更少的解释。",
+    "explanation": [
+      "奥卡姆剃刀指的是：在解释力相近时，应优先选择假设更少的解释。",
+      "理解奥卡姆剃刀时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "奥卡姆剃刀不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-002"
+    ],
+    "paths": [
+      [
+        "philosophy-001",
+        "philosophy-002"
+      ],
+      [
+        "philosophy-001",
+        "philosophy-002"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-002",
+    "title": "证伪主义",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "科学理论应能提出可能被经验推翻的预测。",
+    "explanation": [
+      "证伪主义指的是：科学理论应能提出可能被经验推翻的预测。",
+      "理解证伪主义时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "证伪主义不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-001",
+      "philosophy-003"
+    ],
+    "paths": [
+      [
+        "philosophy-002",
+        "philosophy-001"
+      ],
+      [
+        "philosophy-002",
+        "philosophy-001",
+        "philosophy-003"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-003",
+    "title": "归纳问题",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "从有限经验推出普遍规律并不具备绝对确定性。",
+    "explanation": [
+      "归纳问题指的是：从有限经验推出普遍规律并不具备绝对确定性。",
+      "理解归纳问题时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "归纳问题不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-002",
+      "philosophy-004"
+    ],
+    "paths": [
+      [
+        "philosophy-003",
+        "philosophy-002"
+      ],
+      [
+        "philosophy-003",
+        "philosophy-002",
+        "philosophy-004"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-004",
+    "title": "实用主义",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "观念的意义和价值可由其实际效果来检验。",
+    "explanation": [
+      "实用主义指的是：观念的意义和价值可由其实际效果来检验。",
+      "理解实用主义时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "实用主义不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-003",
+      "philosophy-005"
+    ],
+    "paths": [
+      [
+        "philosophy-004",
+        "philosophy-003"
+      ],
+      [
+        "philosophy-004",
+        "philosophy-003",
+        "philosophy-005"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-005",
+    "title": "功利主义",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "行动的道德价值取决于它带来的总体幸福或效用。",
+    "explanation": [
+      "功利主义指的是：行动的道德价值取决于它带来的总体幸福或效用。",
+      "理解功利主义时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "功利主义不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-004",
+      "philosophy-006"
+    ],
+    "paths": [
+      [
+        "philosophy-005",
+        "philosophy-004"
+      ],
+      [
+        "philosophy-005",
+        "philosophy-004",
+        "philosophy-006"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-006",
+    "title": "义务论",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "道德判断应关注原则和义务，而不只看后果。",
+    "explanation": [
+      "义务论指的是：道德判断应关注原则和义务，而不只看后果。",
+      "理解义务论时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "义务论不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-005",
+      "philosophy-007"
+    ],
+    "paths": [
+      [
+        "philosophy-006",
+        "philosophy-005"
+      ],
+      [
+        "philosophy-006",
+        "philosophy-005",
+        "philosophy-007"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-007",
+    "title": "德性伦理",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "伦理生活重视品格、习惯和成为怎样的人。",
+    "explanation": [
+      "德性伦理指的是：伦理生活重视品格、习惯和成为怎样的人。",
+      "理解德性伦理时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "德性伦理不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-006",
+      "philosophy-008"
+    ],
+    "paths": [
+      [
+        "philosophy-007",
+        "philosophy-006"
+      ],
+      [
+        "philosophy-007",
+        "philosophy-006",
+        "philosophy-008"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-008",
+    "title": "存在主义",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "人需要在不确定世界中为自己的选择承担责任。",
+    "explanation": [
+      "存在主义指的是：人需要在不确定世界中为自己的选择承担责任。",
+      "理解存在主义时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "存在主义不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-007",
+      "philosophy-009"
+    ],
+    "paths": [
+      [
+        "philosophy-008",
+        "philosophy-007"
+      ],
+      [
+        "philosophy-008",
+        "philosophy-007",
+        "philosophy-009"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-009",
+    "title": "荒诞主义",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "人在追求意义时会面对世界沉默和意义缺席的张力。",
+    "explanation": [
+      "荒诞主义指的是：人在追求意义时会面对世界沉默和意义缺席的张力。",
+      "理解荒诞主义时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "荒诞主义不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-008",
+      "philosophy-010"
+    ],
+    "paths": [
+      [
+        "philosophy-009",
+        "philosophy-008"
+      ],
+      [
+        "philosophy-009",
+        "philosophy-008",
+        "philosophy-010"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-010",
+    "title": "社会契约",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "政治秩序可被理解为成员之间的共同约定。",
+    "explanation": [
+      "社会契约指的是：政治秩序可被理解为成员之间的共同约定。",
+      "理解社会契约时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "社会契约不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-009",
+      "philosophy-011"
+    ],
+    "paths": [
+      [
+        "philosophy-010",
+        "philosophy-009"
+      ],
+      [
+        "philosophy-010",
+        "philosophy-009",
+        "philosophy-011"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-011",
+    "title": "自然主义谬误",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "不能仅从事实是什么直接推出价值上应该怎样。",
+    "explanation": [
+      "自然主义谬误指的是：不能仅从事实是什么直接推出价值上应该怎样。",
+      "理解自然主义谬误时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "自然主义谬误不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-010",
+      "philosophy-012"
+    ],
+    "paths": [
+      [
+        "philosophy-011",
+        "philosophy-010"
+      ],
+      [
+        "philosophy-011",
+        "philosophy-010",
+        "philosophy-012"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-012",
+    "title": "稻草人谬误",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "歪曲对方观点后再加以反驳。",
+    "explanation": [
+      "稻草人谬误指的是：歪曲对方观点后再加以反驳。",
+      "理解稻草人谬误时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "稻草人谬误不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-011",
+      "philosophy-013"
+    ],
+    "paths": [
+      [
+        "philosophy-012",
+        "philosophy-011"
+      ],
+      [
+        "philosophy-012",
+        "philosophy-011",
+        "philosophy-013"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-013",
+    "title": "滑坡谬误",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "声称一个小行动必然导致极端后果却缺少充分依据。",
+    "explanation": [
+      "滑坡谬误指的是：声称一个小行动必然导致极端后果却缺少充分依据。",
+      "理解滑坡谬误时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "滑坡谬误不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-012",
+      "philosophy-014"
+    ],
+    "paths": [
+      [
+        "philosophy-013",
+        "philosophy-012"
+      ],
+      [
+        "philosophy-013",
+        "philosophy-012",
+        "philosophy-014"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-014",
+    "title": "循环论证",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "结论被隐藏在前提中，论证没有提供独立支持。",
+    "explanation": [
+      "循环论证指的是：结论被隐藏在前提中，论证没有提供独立支持。",
+      "理解循环论证时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "循环论证不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-013",
+      "philosophy-015"
+    ],
+    "paths": [
+      [
+        "philosophy-014",
+        "philosophy-013"
+      ],
+      [
+        "philosophy-014",
+        "philosophy-013",
+        "philosophy-015"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-015",
+    "title": "诉诸权威",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "把权威意见当成结论成立的充分理由。",
+    "explanation": [
+      "诉诸权威指的是：把权威意见当成结论成立的充分理由。",
+      "理解诉诸权威时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "诉诸权威不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-014",
+      "philosophy-016"
+    ],
+    "paths": [
+      [
+        "philosophy-015",
+        "philosophy-014"
+      ],
+      [
+        "philosophy-015",
+        "philosophy-014",
+        "philosophy-016"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-016",
+    "title": "虚假两难",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "把复杂选择简化成两个排他的选项。",
+    "explanation": [
+      "虚假两难指的是：把复杂选择简化成两个排他的选项。",
+      "理解虚假两难时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "虚假两难不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-015",
+      "philosophy-017"
+    ],
+    "paths": [
+      [
+        "philosophy-016",
+        "philosophy-015"
+      ],
+      [
+        "philosophy-016",
+        "philosophy-015",
+        "philosophy-017"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-017",
+    "title": "同一律",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "一个对象在同一语境下应保持自身同一性。",
+    "explanation": [
+      "同一律指的是：一个对象在同一语境下应保持自身同一性。",
+      "理解同一律时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "同一律不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-016",
+      "philosophy-018"
+    ],
+    "paths": [
+      [
+        "philosophy-017",
+        "philosophy-016"
+      ],
+      [
+        "philosophy-017",
+        "philosophy-016",
+        "philosophy-018"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-018",
+    "title": "充足理由律",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "任何事实或判断都应有足够理由支持。",
+    "explanation": [
+      "充足理由律指的是：任何事实或判断都应有足够理由支持。",
+      "理解充足理由律时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "充足理由律不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-017",
+      "philosophy-019"
+    ],
+    "paths": [
+      [
+        "philosophy-018",
+        "philosophy-017"
+      ],
+      [
+        "philosophy-018",
+        "philosophy-017",
+        "philosophy-019"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-019",
+    "title": "范畴错误",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "把属于一种类别的性质错误套用到另一类别。",
+    "explanation": [
+      "范畴错误指的是：把属于一种类别的性质错误套用到另一类别。",
+      "理解范畴错误时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "范畴错误不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-018",
+      "philosophy-020"
+    ],
+    "paths": [
+      [
+        "philosophy-019",
+        "philosophy-018"
+      ],
+      [
+        "philosophy-019",
+        "philosophy-018",
+        "philosophy-020"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-020",
+    "title": "工具理性",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "关注达成目标的有效手段，而不必讨论目标本身。",
+    "explanation": [
+      "工具理性指的是：关注达成目标的有效手段，而不必讨论目标本身。",
+      "理解工具理性时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "工具理性不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-019",
+      "philosophy-021"
+    ],
+    "paths": [
+      [
+        "philosophy-020",
+        "philosophy-019"
+      ],
+      [
+        "philosophy-020",
+        "philosophy-019",
+        "philosophy-021"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-021",
+    "title": "价值理性",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "行动由价值信念驱动，即使不一定最有效率。",
+    "explanation": [
+      "价值理性指的是：行动由价值信念驱动，即使不一定最有效率。",
+      "理解价值理性时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "价值理性不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-020",
+      "philosophy-022"
+    ],
+    "paths": [
+      [
+        "philosophy-021",
+        "philosophy-020"
+      ],
+      [
+        "philosophy-021",
+        "philosophy-020",
+        "philosophy-022"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-022",
+    "title": "怀疑主义",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "对知识主张保持审查，要求更强证据。",
+    "explanation": [
+      "怀疑主义指的是：对知识主张保持审查，要求更强证据。",
+      "理解怀疑主义时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "怀疑主义不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-021",
+      "philosophy-023"
+    ],
+    "paths": [
+      [
+        "philosophy-022",
+        "philosophy-021"
+      ],
+      [
+        "philosophy-022",
+        "philosophy-021",
+        "philosophy-023"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-023",
+    "title": "经验主义",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "认为知识主要来自感官经验和观察。",
+    "explanation": [
+      "经验主义指的是：认为知识主要来自感官经验和观察。",
+      "理解经验主义时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "经验主义不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-022",
+      "philosophy-024"
+    ],
+    "paths": [
+      [
+        "philosophy-023",
+        "philosophy-022"
+      ],
+      [
+        "philosophy-023",
+        "philosophy-022",
+        "philosophy-024"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-024",
+    "title": "理性主义",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "强调理性推演和先验原则在知识中的作用。",
+    "explanation": [
+      "理性主义指的是：强调理性推演和先验原则在知识中的作用。",
+      "理解理性主义时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "理性主义不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-023",
+      "philosophy-025"
+    ],
+    "paths": [
+      [
+        "philosophy-024",
+        "philosophy-023"
+      ],
+      [
+        "philosophy-024",
+        "philosophy-023",
+        "philosophy-025"
+      ]
+    ]
+  },
+  {
+    "id": "philosophy-025",
+    "title": "解释学循环",
+    "discipline": "philosophy",
+    "topics": [
+      "思维哲学",
+      "哲学"
+    ],
+    "summary": "理解整体和部分需要来回修正彼此含义。",
+    "explanation": [
+      "解释学循环指的是：理解整体和部分需要来回修正彼此含义。",
+      "理解解释学循环时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "讨论价值、知识或论证时，可以用它澄清概念并检查推理是否成立。",
+    "misconception": "解释学循环不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "批判性思维",
+      "价值判断",
+      "论证分析",
+      "自我理解"
+    ],
+    "relatedIds": [
+      "philosophy-024"
+    ],
+    "paths": [
+      [
+        "philosophy-025",
+        "philosophy-024"
+      ],
+      [
+        "philosophy-025",
+        "philosophy-024"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-001",
+    "title": "社会资本",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "关系网络、信任和互惠规范能带来行动资源。",
+    "explanation": [
+      "社会资本指的是：关系网络、信任和互惠规范能带来行动资源。",
+      "理解社会资本时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "社会资本不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-002"
+    ],
+    "paths": [
+      [
+        "sociology-001",
+        "sociology-002"
+      ],
+      [
+        "sociology-001",
+        "sociology-002"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-002",
+    "title": "文化资本",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "教育、品味和表达方式会影响社会机会。",
+    "explanation": [
+      "文化资本指的是：教育、品味和表达方式会影响社会机会。",
+      "理解文化资本时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "文化资本不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-001",
+      "sociology-003"
+    ],
+    "paths": [
+      [
+        "sociology-002",
+        "sociology-001"
+      ],
+      [
+        "sociology-002",
+        "sociology-001",
+        "sociology-003"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-003",
+    "title": "符号互动论",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "人通过符号和互动建构自我与社会意义。",
+    "explanation": [
+      "符号互动论指的是：人通过符号和互动建构自我与社会意义。",
+      "理解符号互动论时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "符号互动论不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-002",
+      "sociology-004"
+    ],
+    "paths": [
+      [
+        "sociology-003",
+        "sociology-002"
+      ],
+      [
+        "sociology-003",
+        "sociology-002",
+        "sociology-004"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-004",
+    "title": "角色冲突",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "一个人承担的不同社会角色产生不相容期待。",
+    "explanation": [
+      "角色冲突指的是：一个人承担的不同社会角色产生不相容期待。",
+      "理解角色冲突时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "角色冲突不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-003",
+      "sociology-005"
+    ],
+    "paths": [
+      [
+        "sociology-004",
+        "sociology-003"
+      ],
+      [
+        "sociology-004",
+        "sociology-003",
+        "sociology-005"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-005",
+    "title": "社会规范",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "群体共享的行为期待会约束成员行动。",
+    "explanation": [
+      "社会规范指的是：群体共享的行为期待会约束成员行动。",
+      "理解社会规范时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "社会规范不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-004",
+      "sociology-006"
+    ],
+    "paths": [
+      [
+        "sociology-005",
+        "sociology-004"
+      ],
+      [
+        "sociology-005",
+        "sociology-004",
+        "sociology-006"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-006",
+    "title": "标签理论",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "被贴上的社会标签会影响个体自我认同和他人对待。",
+    "explanation": [
+      "标签理论指的是：被贴上的社会标签会影响个体自我认同和他人对待。",
+      "理解标签理论时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "标签理论不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-005",
+      "sociology-007"
+    ],
+    "paths": [
+      [
+        "sociology-006",
+        "sociology-005"
+      ],
+      [
+        "sociology-006",
+        "sociology-005",
+        "sociology-007"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-007",
+    "title": "越轨行为",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "偏离社会规范的行为，其意义取决于社会定义。",
+    "explanation": [
+      "越轨行为指的是：偏离社会规范的行为，其意义取决于社会定义。",
+      "理解越轨行为时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "越轨行为不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-006",
+      "sociology-008"
+    ],
+    "paths": [
+      [
+        "sociology-007",
+        "sociology-006"
+      ],
+      [
+        "sociology-007",
+        "sociology-006",
+        "sociology-008"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-008",
+    "title": "社会分层",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "社会资源和地位在群体间不均等分布。",
+    "explanation": [
+      "社会分层指的是：社会资源和地位在群体间不均等分布。",
+      "理解社会分层时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "社会分层不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-007",
+      "sociology-009"
+    ],
+    "paths": [
+      [
+        "sociology-008",
+        "sociology-007"
+      ],
+      [
+        "sociology-008",
+        "sociology-007",
+        "sociology-009"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-009",
+    "title": "地位焦虑",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "个体因比较社会位置而产生不安和压力。",
+    "explanation": [
+      "地位焦虑指的是：个体因比较社会位置而产生不安和压力。",
+      "理解地位焦虑时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "地位焦虑不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-008",
+      "sociology-010"
+    ],
+    "paths": [
+      [
+        "sociology-009",
+        "sociology-008"
+      ],
+      [
+        "sociology-009",
+        "sociology-008",
+        "sociology-010"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-010",
+    "title": "集体行动",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "多个个体为共同目标协调行动。",
+    "explanation": [
+      "集体行动指的是：多个个体为共同目标协调行动。",
+      "理解集体行动时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "集体行动不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-009",
+      "sociology-011"
+    ],
+    "paths": [
+      [
+        "sociology-010",
+        "sociology-009"
+      ],
+      [
+        "sociology-010",
+        "sociology-009",
+        "sociology-011"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-011",
+    "title": "搭便车问题",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "人可能享受集体成果却不承担相应成本。",
+    "explanation": [
+      "搭便车问题指的是：人可能享受集体成果却不承担相应成本。",
+      "理解搭便车问题时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "搭便车问题不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-010",
+      "sociology-012"
+    ],
+    "paths": [
+      [
+        "sociology-011",
+        "sociology-010"
+      ],
+      [
+        "sociology-011",
+        "sociology-010",
+        "sociology-012"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-012",
+    "title": "社会流动",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "个体或群体在社会层级中的位置变化。",
+    "explanation": [
+      "社会流动指的是：个体或群体在社会层级中的位置变化。",
+      "理解社会流动时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "社会流动不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-011",
+      "sociology-013"
+    ],
+    "paths": [
+      [
+        "sociology-012",
+        "sociology-011"
+      ],
+      [
+        "sociology-012",
+        "sociology-011",
+        "sociology-013"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-013",
+    "title": "制度化",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "某种做法逐渐变成稳定规则和惯例。",
+    "explanation": [
+      "制度化指的是：某种做法逐渐变成稳定规则和惯例。",
+      "理解制度化时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "制度化不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-012",
+      "sociology-014"
+    ],
+    "paths": [
+      [
+        "sociology-013",
+        "sociology-012"
+      ],
+      [
+        "sociology-013",
+        "sociology-012",
+        "sociology-014"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-014",
+    "title": "社会化",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "个体学习社会规范、角色和价值观的过程。",
+    "explanation": [
+      "社会化指的是：个体学习社会规范、角色和价值观的过程。",
+      "理解社会化时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "社会化不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-013",
+      "sociology-015"
+    ],
+    "paths": [
+      [
+        "sociology-014",
+        "sociology-013"
+      ],
+      [
+        "sociology-014",
+        "sociology-013",
+        "sociology-015"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-015",
+    "title": "参照群体",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "个体用来比较、模仿或评价自己的群体。",
+    "explanation": [
+      "参照群体指的是：个体用来比较、模仿或评价自己的群体。",
+      "理解参照群体时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "参照群体不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-014",
+      "sociology-016"
+    ],
+    "paths": [
+      [
+        "sociology-015",
+        "sociology-014"
+      ],
+      [
+        "sociology-015",
+        "sociology-014",
+        "sociology-016"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-016",
+    "title": "身份认同",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "人对自己所属群体和社会位置的理解。",
+    "explanation": [
+      "身份认同指的是：人对自己所属群体和社会位置的理解。",
+      "理解身份认同时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "身份认同不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-015",
+      "sociology-017"
+    ],
+    "paths": [
+      [
+        "sociology-016",
+        "sociology-015"
+      ],
+      [
+        "sociology-016",
+        "sociology-015",
+        "sociology-017"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-017",
+    "title": "群体极化",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "讨论后群体观点可能比成员初始观点更极端。",
+    "explanation": [
+      "群体极化指的是：讨论后群体观点可能比成员初始观点更极端。",
+      "理解群体极化时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "群体极化不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-016",
+      "sociology-018"
+    ],
+    "paths": [
+      [
+        "sociology-017",
+        "sociology-016"
+      ],
+      [
+        "sociology-017",
+        "sociology-016",
+        "sociology-018"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-018",
+    "title": "社会网络",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "个体之间的关系结构会影响信息和资源流动。",
+    "explanation": [
+      "社会网络指的是：个体之间的关系结构会影响信息和资源流动。",
+      "理解社会网络时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "社会网络不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-017",
+      "sociology-019"
+    ],
+    "paths": [
+      [
+        "sociology-018",
+        "sociology-017"
+      ],
+      [
+        "sociology-018",
+        "sociology-017",
+        "sociology-019"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-019",
+    "title": "弱关系力量",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "不太亲密的关系反而常提供新信息和机会。",
+    "explanation": [
+      "弱关系力量指的是：不太亲密的关系反而常提供新信息和机会。",
+      "理解弱关系力量时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "弱关系力量不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-018",
+      "sociology-020"
+    ],
+    "paths": [
+      [
+        "sociology-019",
+        "sociology-018"
+      ],
+      [
+        "sociology-019",
+        "sociology-018",
+        "sociology-020"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-020",
+    "title": "结构洞",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "连接不同网络群体的位置能获得信息优势。",
+    "explanation": [
+      "结构洞指的是：连接不同网络群体的位置能获得信息优势。",
+      "理解结构洞时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "结构洞不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-019",
+      "sociology-021"
+    ],
+    "paths": [
+      [
+        "sociology-020",
+        "sociology-019"
+      ],
+      [
+        "sociology-020",
+        "sociology-019",
+        "sociology-021"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-021",
+    "title": "马太效应",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "优势会累积，强者更容易获得更多资源。",
+    "explanation": [
+      "马太效应指的是：优势会累积，强者更容易获得更多资源。",
+      "理解马太效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "马太效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-020",
+      "sociology-022"
+    ],
+    "paths": [
+      [
+        "sociology-021",
+        "sociology-020"
+      ],
+      [
+        "sociology-021",
+        "sociology-020",
+        "sociology-022"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-022",
+    "title": "相对剥夺",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "不满常来自与参照对象比较后的落差感。",
+    "explanation": [
+      "相对剥夺指的是：不满常来自与参照对象比较后的落差感。",
+      "理解相对剥夺时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "相对剥夺不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-021",
+      "sociology-023"
+    ],
+    "paths": [
+      [
+        "sociology-022",
+        "sociology-021"
+      ],
+      [
+        "sociology-022",
+        "sociology-021",
+        "sociology-023"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-023",
+    "title": "道德恐慌",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "社会对某类威胁产生放大且情绪化的集体反应。",
+    "explanation": [
+      "道德恐慌指的是：社会对某类威胁产生放大且情绪化的集体反应。",
+      "理解道德恐慌时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "道德恐慌不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-022",
+      "sociology-024"
+    ],
+    "paths": [
+      [
+        "sociology-023",
+        "sociology-022"
+      ],
+      [
+        "sociology-023",
+        "sociology-022",
+        "sociology-024"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-024",
+    "title": "刻板印象",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "对群体的简化认知会影响个体判断。",
+    "explanation": [
+      "刻板印象指的是：对群体的简化认知会影响个体判断。",
+      "理解刻板印象时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "刻板印象不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-023",
+      "sociology-025"
+    ],
+    "paths": [
+      [
+        "sociology-024",
+        "sociology-023"
+      ],
+      [
+        "sociology-024",
+        "sociology-023",
+        "sociology-025"
+      ]
+    ]
+  },
+  {
+    "id": "sociology-025",
+    "title": "内群体偏好",
+    "discipline": "sociology",
+    "topics": [
+      "社会机制",
+      "社会学"
+    ],
+    "summary": "人倾向更信任和偏爱自己所属群体。",
+    "explanation": [
+      "内群体偏好指的是：人倾向更信任和偏爱自己所属群体。",
+      "理解内群体偏好时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "观察群体、阶层或公共事件时，可以用它理解个人选择背后的结构力量。",
+    "misconception": "内群体偏好不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "社会观察",
+      "群体分析",
+      "组织研究",
+      "公共议题"
+    ],
+    "relatedIds": [
+      "sociology-024"
+    ],
+    "paths": [
+      [
+        "sociology-025",
+        "sociology-024"
+      ],
+      [
+        "sociology-025",
+        "sociology-024"
+      ]
+    ]
+  },
+  {
+    "id": "communication-001",
+    "title": "议程设置",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "媒体不一定决定人们怎么想，却能影响人们想什么。",
+    "explanation": [
+      "议程设置指的是：媒体不一定决定人们怎么想，却能影响人们想什么。",
+      "理解议程设置时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "议程设置不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-002"
+    ],
+    "paths": [
+      [
+        "communication-001",
+        "communication-002"
+      ],
+      [
+        "communication-001",
+        "communication-002"
+      ]
+    ]
+  },
+  {
+    "id": "communication-002",
+    "title": "框架效应",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "信息呈现方式会改变受众理解和判断。",
+    "explanation": [
+      "框架效应指的是：信息呈现方式会改变受众理解和判断。",
+      "理解框架效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "框架效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-001",
+      "communication-003"
+    ],
+    "paths": [
+      [
+        "communication-002",
+        "communication-001"
+      ],
+      [
+        "communication-002",
+        "communication-001",
+        "communication-003"
+      ]
+    ]
+  },
+  {
+    "id": "communication-003",
+    "title": "沉默的螺旋",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "人若认为自己意见处于少数，可能减少公开表达。",
+    "explanation": [
+      "沉默的螺旋指的是：人若认为自己意见处于少数，可能减少公开表达。",
+      "理解沉默的螺旋时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "沉默的螺旋不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-002",
+      "communication-004"
+    ],
+    "paths": [
+      [
+        "communication-003",
+        "communication-002"
+      ],
+      [
+        "communication-003",
+        "communication-002",
+        "communication-004"
+      ]
+    ]
+  },
+  {
+    "id": "communication-004",
+    "title": "两级传播",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "信息常先影响意见领袖，再通过他们扩散给大众。",
+    "explanation": [
+      "两级传播指的是：信息常先影响意见领袖，再通过他们扩散给大众。",
+      "理解两级传播时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "两级传播不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-003",
+      "communication-005"
+    ],
+    "paths": [
+      [
+        "communication-004",
+        "communication-003"
+      ],
+      [
+        "communication-004",
+        "communication-003",
+        "communication-005"
+      ]
+    ]
+  },
+  {
+    "id": "communication-005",
+    "title": "把关人理论",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "信息进入公众视野前会被编辑、平台或机构筛选。",
+    "explanation": [
+      "把关人理论指的是：信息进入公众视野前会被编辑、平台或机构筛选。",
+      "理解把关人理论时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "把关人理论不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-004",
+      "communication-006"
+    ],
+    "paths": [
+      [
+        "communication-005",
+        "communication-004"
+      ],
+      [
+        "communication-005",
+        "communication-004",
+        "communication-006"
+      ]
+    ]
+  },
+  {
+    "id": "communication-006",
+    "title": "培养理论",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "长期媒介接触会塑造人对社会现实的认知。",
+    "explanation": [
+      "培养理论指的是：长期媒介接触会塑造人对社会现实的认知。",
+      "理解培养理论时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "培养理论不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-005",
+      "communication-007"
+    ],
+    "paths": [
+      [
+        "communication-006",
+        "communication-005"
+      ],
+      [
+        "communication-006",
+        "communication-005",
+        "communication-007"
+      ]
+    ]
+  },
+  {
+    "id": "communication-007",
+    "title": "使用与满足",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "受众会主动选择媒介以满足信息、娱乐或社交需求。",
+    "explanation": [
+      "使用与满足指的是：受众会主动选择媒介以满足信息、娱乐或社交需求。",
+      "理解使用与满足时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "使用与满足不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-006",
+      "communication-008"
+    ],
+    "paths": [
+      [
+        "communication-007",
+        "communication-006"
+      ],
+      [
+        "communication-007",
+        "communication-006",
+        "communication-008"
+      ]
+    ]
+  },
+  {
+    "id": "communication-008",
+    "title": "编码解码",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "传播者编码信息，受众会根据自身背景进行解读。",
+    "explanation": [
+      "编码解码指的是：传播者编码信息，受众会根据自身背景进行解读。",
+      "理解编码解码时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "编码解码不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-007",
+      "communication-009"
+    ],
+    "paths": [
+      [
+        "communication-008",
+        "communication-007"
+      ],
+      [
+        "communication-008",
+        "communication-007",
+        "communication-009"
+      ]
+    ]
+  },
+  {
+    "id": "communication-009",
+    "title": "噪音干扰",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "传播过程中任何削弱信息准确理解的因素。",
+    "explanation": [
+      "噪音干扰指的是：传播过程中任何削弱信息准确理解的因素。",
+      "理解噪音干扰时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "噪音干扰不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-008",
+      "communication-010"
+    ],
+    "paths": [
+      [
+        "communication-009",
+        "communication-008"
+      ],
+      [
+        "communication-009",
+        "communication-008",
+        "communication-010"
+      ]
+    ]
+  },
+  {
+    "id": "communication-010",
+    "title": "信源可信度",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "受众对信息来源专业性和可靠性的判断。",
+    "explanation": [
+      "信源可信度指的是：受众对信息来源专业性和可靠性的判断。",
+      "理解信源可信度时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "信源可信度不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-009",
+      "communication-011"
+    ],
+    "paths": [
+      [
+        "communication-010",
+        "communication-009"
+      ],
+      [
+        "communication-010",
+        "communication-009",
+        "communication-011"
+      ]
+    ]
+  },
+  {
+    "id": "communication-011",
+    "title": "叙事运输",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "人沉浸在故事中时，更容易接受其中观点。",
+    "explanation": [
+      "叙事运输指的是：人沉浸在故事中时，更容易接受其中观点。",
+      "理解叙事运输时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "叙事运输不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-010",
+      "communication-012"
+    ],
+    "paths": [
+      [
+        "communication-011",
+        "communication-010"
+      ],
+      [
+        "communication-011",
+        "communication-010",
+        "communication-012"
+      ]
+    ]
+  },
+  {
+    "id": "communication-012",
+    "title": "社会认同传播",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "人会因群体身份而更容易接受同群体信息。",
+    "explanation": [
+      "社会认同传播指的是：人会因群体身份而更容易接受同群体信息。",
+      "理解社会认同传播时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "社会认同传播不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-011",
+      "communication-013"
+    ],
+    "paths": [
+      [
+        "communication-012",
+        "communication-011"
+      ],
+      [
+        "communication-012",
+        "communication-011",
+        "communication-013"
+      ]
+    ]
+  },
+  {
+    "id": "communication-013",
+    "title": "意见领袖",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "在特定社群中能影响他人判断和选择的人。",
+    "explanation": [
+      "意见领袖指的是：在特定社群中能影响他人判断和选择的人。",
+      "理解意见领袖时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "意见领袖不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-012",
+      "communication-014"
+    ],
+    "paths": [
+      [
+        "communication-013",
+        "communication-012"
+      ],
+      [
+        "communication-013",
+        "communication-012",
+        "communication-014"
+      ]
+    ]
+  },
+  {
+    "id": "communication-014",
+    "title": "扩散创新",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "新观念和产品会通过社群网络逐步被采用。",
+    "explanation": [
+      "扩散创新指的是：新观念和产品会通过社群网络逐步被采用。",
+      "理解扩散创新时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "扩散创新不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-013",
+      "communication-015"
+    ],
+    "paths": [
+      [
+        "communication-014",
+        "communication-013"
+      ],
+      [
+        "communication-014",
+        "communication-013",
+        "communication-015"
+      ]
+    ]
+  },
+  {
+    "id": "communication-015",
+    "title": "媒介即讯息",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "媒介形式本身会改变信息结构和社会体验。",
+    "explanation": [
+      "媒介即讯息指的是：媒介形式本身会改变信息结构和社会体验。",
+      "理解媒介即讯息时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "媒介即讯息不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-014",
+      "communication-016"
+    ],
+    "paths": [
+      [
+        "communication-015",
+        "communication-014"
+      ],
+      [
+        "communication-015",
+        "communication-014",
+        "communication-016"
+      ]
+    ]
+  },
+  {
+    "id": "communication-016",
+    "title": "注意力经济",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "人的注意力稀缺，平台和内容围绕注意力竞争。",
+    "explanation": [
+      "注意力经济指的是：人的注意力稀缺，平台和内容围绕注意力竞争。",
+      "理解注意力经济时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "注意力经济不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-015",
+      "communication-017"
+    ],
+    "paths": [
+      [
+        "communication-016",
+        "communication-015"
+      ],
+      [
+        "communication-016",
+        "communication-015",
+        "communication-017"
+      ]
+    ]
+  },
+  {
+    "id": "communication-017",
+    "title": "信息茧房",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "个体长期接触相似信息，视野可能被过滤和收窄。",
+    "explanation": [
+      "信息茧房指的是：个体长期接触相似信息，视野可能被过滤和收窄。",
+      "理解信息茧房时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "信息茧房不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-016",
+      "communication-018"
+    ],
+    "paths": [
+      [
+        "communication-017",
+        "communication-016"
+      ],
+      [
+        "communication-017",
+        "communication-016",
+        "communication-018"
+      ]
+    ]
+  },
+  {
+    "id": "communication-018",
+    "title": "回音室效应",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "相似观点在封闭圈层中反复强化。",
+    "explanation": [
+      "回音室效应指的是：相似观点在封闭圈层中反复强化。",
+      "理解回音室效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "回音室效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-017",
+      "communication-019"
+    ],
+    "paths": [
+      [
+        "communication-018",
+        "communication-017"
+      ],
+      [
+        "communication-018",
+        "communication-017",
+        "communication-019"
+      ]
+    ]
+  },
+  {
+    "id": "communication-019",
+    "title": "病毒式传播",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "内容通过用户自发转发实现快速扩散。",
+    "explanation": [
+      "病毒式传播指的是：内容通过用户自发转发实现快速扩散。",
+      "理解病毒式传播时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "病毒式传播不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-018",
+      "communication-020"
+    ],
+    "paths": [
+      [
+        "communication-019",
+        "communication-018"
+      ],
+      [
+        "communication-019",
+        "communication-018",
+        "communication-020"
+      ]
+    ]
+  },
+  {
+    "id": "communication-020",
+    "title": "品牌定位",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "让品牌在用户心智中占据清晰而差异化的位置。",
+    "explanation": [
+      "品牌定位指的是：让品牌在用户心智中占据清晰而差异化的位置。",
+      "理解品牌定位时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "品牌定位不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-019",
+      "communication-021"
+    ],
+    "paths": [
+      [
+        "communication-020",
+        "communication-019"
+      ],
+      [
+        "communication-020",
+        "communication-019",
+        "communication-021"
+      ]
+    ]
+  },
+  {
+    "id": "communication-021",
+    "title": "认知流畅性",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "更容易处理的信息通常更容易被喜欢和相信。",
+    "explanation": [
+      "认知流畅性指的是：更容易处理的信息通常更容易被喜欢和相信。",
+      "理解认知流畅性时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "认知流畅性不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-020",
+      "communication-022"
+    ],
+    "paths": [
+      [
+        "communication-021",
+        "communication-020"
+      ],
+      [
+        "communication-021",
+        "communication-020",
+        "communication-022"
+      ]
+    ]
+  },
+  {
+    "id": "communication-022",
+    "title": "故事化表达",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "用情境、人物和冲突组织信息以增强理解和记忆。",
+    "explanation": [
+      "故事化表达指的是：用情境、人物和冲突组织信息以增强理解和记忆。",
+      "理解故事化表达时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "故事化表达不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-021",
+      "communication-023"
+    ],
+    "paths": [
+      [
+        "communication-022",
+        "communication-021"
+      ],
+      [
+        "communication-022",
+        "communication-021",
+        "communication-023"
+      ]
+    ]
+  },
+  {
+    "id": "communication-023",
+    "title": "危机沟通",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "组织在危机中管理信息、责任和信任的过程。",
+    "explanation": [
+      "危机沟通指的是：组织在危机中管理信息、责任和信任的过程。",
+      "理解危机沟通时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "危机沟通不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-022",
+      "communication-024"
+    ],
+    "paths": [
+      [
+        "communication-023",
+        "communication-022"
+      ],
+      [
+        "communication-023",
+        "communication-022",
+        "communication-024"
+      ]
+    ]
+  },
+  {
+    "id": "communication-024",
+    "title": "说服路径",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "人可能通过中心路径或外周线索接受说服。",
+    "explanation": [
+      "说服路径指的是：人可能通过中心路径或外周线索接受说服。",
+      "理解说服路径时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "说服路径不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-023",
+      "communication-025"
+    ],
+    "paths": [
+      [
+        "communication-024",
+        "communication-023"
+      ],
+      [
+        "communication-024",
+        "communication-023",
+        "communication-025"
+      ]
+    ]
+  },
+  {
+    "id": "communication-025",
+    "title": "社交证明",
+    "discipline": "communication",
+    "topics": [
+      "传播与媒介",
+      "传播学"
+    ],
+    "summary": "人会把他人的选择当作判断依据。",
+    "explanation": [
+      "社交证明指的是：人会把他人的选择当作判断依据。",
+      "理解社交证明时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "设计内容、品牌或公共表达时，可以用它判断信息如何被筛选、理解和扩散。",
+    "misconception": "社交证明不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "内容传播",
+      "品牌沟通",
+      "媒体识读",
+      "公共表达"
+    ],
+    "relatedIds": [
+      "communication-024"
+    ],
+    "paths": [
+      [
+        "communication-025",
+        "communication-024"
+      ],
+      [
+        "communication-025",
+        "communication-024"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-001",
+    "title": "基础率",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "总体中某事件原本发生的比例，是判断概率的重要参照。",
+    "explanation": [
+      "基础率指的是：总体中某事件原本发生的比例，是判断概率的重要参照。",
+      "理解基础率时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "基础率不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-002"
+    ],
+    "paths": [
+      [
+        "statistics-001",
+        "statistics-002"
+      ],
+      [
+        "statistics-001",
+        "statistics-002"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-002",
+    "title": "贝叶斯更新",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "根据新证据修正原有概率判断。",
+    "explanation": [
+      "贝叶斯更新指的是：根据新证据修正原有概率判断。",
+      "理解贝叶斯更新时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "贝叶斯更新不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-001",
+      "statistics-003"
+    ],
+    "paths": [
+      [
+        "statistics-002",
+        "statistics-001"
+      ],
+      [
+        "statistics-002",
+        "statistics-001",
+        "statistics-003"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-003",
+    "title": "相关不等于因果",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "两个变量一起变化不代表一个导致另一个。",
+    "explanation": [
+      "相关不等于因果指的是：两个变量一起变化不代表一个导致另一个。",
+      "理解相关不等于因果时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "相关不等于因果不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-002",
+      "statistics-004"
+    ],
+    "paths": [
+      [
+        "statistics-003",
+        "statistics-002"
+      ],
+      [
+        "statistics-003",
+        "statistics-002",
+        "statistics-004"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-004",
+    "title": "混杂变量",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "同时影响原因和结果的第三方变量。",
+    "explanation": [
+      "混杂变量指的是：同时影响原因和结果的第三方变量。",
+      "理解混杂变量时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "混杂变量不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-003",
+      "statistics-005"
+    ],
+    "paths": [
+      [
+        "statistics-004",
+        "statistics-003"
+      ],
+      [
+        "statistics-004",
+        "statistics-003",
+        "statistics-005"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-005",
+    "title": "抽样偏差",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "样本获取方式导致样本不能代表总体。",
+    "explanation": [
+      "抽样偏差指的是：样本获取方式导致样本不能代表总体。",
+      "理解抽样偏差时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "抽样偏差不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-004",
+      "statistics-006"
+    ],
+    "paths": [
+      [
+        "statistics-005",
+        "statistics-004"
+      ],
+      [
+        "statistics-005",
+        "statistics-004",
+        "statistics-006"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-006",
+    "title": "幸存者偏差",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "只观察幸存案例会忽略失败样本的信息。",
+    "explanation": [
+      "幸存者偏差指的是：只观察幸存案例会忽略失败样本的信息。",
+      "理解幸存者偏差时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "幸存者偏差不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-005",
+      "statistics-007"
+    ],
+    "paths": [
+      [
+        "statistics-006",
+        "statistics-005"
+      ],
+      [
+        "statistics-006",
+        "statistics-005",
+        "statistics-007"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-007",
+    "title": "回归均值",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "极端表现后，后续结果往往更接近平均水平。",
+    "explanation": [
+      "回归均值指的是：极端表现后，后续结果往往更接近平均水平。",
+      "理解回归均值时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "回归均值不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-006",
+      "statistics-008"
+    ],
+    "paths": [
+      [
+        "statistics-007",
+        "statistics-006"
+      ],
+      [
+        "statistics-007",
+        "statistics-006",
+        "statistics-008"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-008",
+    "title": "大数定律",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "样本量足够大时，样本平均会趋近真实期望。",
+    "explanation": [
+      "大数定律指的是：样本量足够大时，样本平均会趋近真实期望。",
+      "理解大数定律时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "大数定律不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-007",
+      "statistics-009"
+    ],
+    "paths": [
+      [
+        "statistics-008",
+        "statistics-007"
+      ],
+      [
+        "statistics-008",
+        "statistics-007",
+        "statistics-009"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-009",
+    "title": "中心极限定理",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "许多独立随机变量之和会近似服从正态分布。",
+    "explanation": [
+      "中心极限定理指的是：许多独立随机变量之和会近似服从正态分布。",
+      "理解中心极限定理时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "中心极限定理不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-008",
+      "statistics-010"
+    ],
+    "paths": [
+      [
+        "statistics-009",
+        "statistics-008"
+      ],
+      [
+        "statistics-009",
+        "statistics-008",
+        "statistics-010"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-010",
+    "title": "置信区间",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "用区间表达估计值的不确定性范围。",
+    "explanation": [
+      "置信区间指的是：用区间表达估计值的不确定性范围。",
+      "理解置信区间时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "置信区间不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-009",
+      "statistics-011"
+    ],
+    "paths": [
+      [
+        "statistics-010",
+        "statistics-009"
+      ],
+      [
+        "statistics-010",
+        "statistics-009",
+        "statistics-011"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-011",
+    "title": "显著性水平",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "判断结果是否足以拒绝原假设的阈值。",
+    "explanation": [
+      "显著性水平指的是：判断结果是否足以拒绝原假设的阈值。",
+      "理解显著性水平时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "显著性水平不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-010",
+      "statistics-012"
+    ],
+    "paths": [
+      [
+        "statistics-011",
+        "statistics-010"
+      ],
+      [
+        "statistics-011",
+        "statistics-010",
+        "statistics-012"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-012",
+    "title": "p值",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "在原假设为真时观察到当前或更极端结果的概率。",
+    "explanation": [
+      "p值指的是：在原假设为真时观察到当前或更极端结果的概率。",
+      "理解p值时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "p值不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-011",
+      "statistics-013"
+    ],
+    "paths": [
+      [
+        "statistics-012",
+        "statistics-011"
+      ],
+      [
+        "statistics-012",
+        "statistics-011",
+        "statistics-013"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-013",
+    "title": "统计功效",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "研究发现真实效应的能力。",
+    "explanation": [
+      "统计功效指的是：研究发现真实效应的能力。",
+      "理解统计功效时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "统计功效不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-012",
+      "statistics-014"
+    ],
+    "paths": [
+      [
+        "statistics-013",
+        "statistics-012"
+      ],
+      [
+        "statistics-013",
+        "statistics-012",
+        "statistics-014"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-014",
+    "title": "效应量",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "差异或关系的实际大小，而不只是是否显著。",
+    "explanation": [
+      "效应量指的是：差异或关系的实际大小，而不只是是否显著。",
+      "理解效应量时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "效应量不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-013",
+      "statistics-015"
+    ],
+    "paths": [
+      [
+        "statistics-014",
+        "statistics-013"
+      ],
+      [
+        "statistics-014",
+        "statistics-013",
+        "statistics-015"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-015",
+    "title": "过拟合",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "模型过度贴合训练数据而失去泛化能力。",
+    "explanation": [
+      "过拟合指的是：模型过度贴合训练数据而失去泛化能力。",
+      "理解过拟合时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "过拟合不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-014",
+      "statistics-016"
+    ],
+    "paths": [
+      [
+        "statistics-015",
+        "statistics-014"
+      ],
+      [
+        "statistics-015",
+        "statistics-014",
+        "statistics-016"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-016",
+    "title": "欠拟合",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "模型过于简单，无法捕捉数据中的重要规律。",
+    "explanation": [
+      "欠拟合指的是：模型过于简单，无法捕捉数据中的重要规律。",
+      "理解欠拟合时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "欠拟合不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-015",
+      "statistics-017"
+    ],
+    "paths": [
+      [
+        "statistics-016",
+        "statistics-015"
+      ],
+      [
+        "statistics-016",
+        "statistics-015",
+        "statistics-017"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-017",
+    "title": "交叉验证",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "用多次训练和验证划分评估模型泛化能力。",
+    "explanation": [
+      "交叉验证指的是：用多次训练和验证划分评估模型泛化能力。",
+      "理解交叉验证时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "交叉验证不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-016",
+      "statistics-018"
+    ],
+    "paths": [
+      [
+        "statistics-017",
+        "statistics-016"
+      ],
+      [
+        "statistics-017",
+        "statistics-016",
+        "statistics-018"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-018",
+    "title": "A/B测试",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "随机分组比较不同方案对结果的影响。",
+    "explanation": [
+      "A/B测试指的是：随机分组比较不同方案对结果的影响。",
+      "理解A/B测试时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "A/B测试不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-017",
+      "statistics-019"
+    ],
+    "paths": [
+      [
+        "statistics-018",
+        "statistics-017"
+      ],
+      [
+        "statistics-018",
+        "statistics-017",
+        "statistics-019"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-019",
+    "title": "样本量",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "样本数量会影响估计精度和检验能力。",
+    "explanation": [
+      "样本量指的是：样本数量会影响估计精度和检验能力。",
+      "理解样本量时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "样本量不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-018",
+      "statistics-020"
+    ],
+    "paths": [
+      [
+        "statistics-019",
+        "statistics-018"
+      ],
+      [
+        "statistics-019",
+        "statistics-018",
+        "statistics-020"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-020",
+    "title": "置信水平",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "长期重复抽样中区间覆盖真实参数的比例。",
+    "explanation": [
+      "置信水平指的是：长期重复抽样中区间覆盖真实参数的比例。",
+      "理解置信水平时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "置信水平不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-019",
+      "statistics-021"
+    ],
+    "paths": [
+      [
+        "statistics-020",
+        "statistics-019"
+      ],
+      [
+        "statistics-020",
+        "statistics-019",
+        "statistics-021"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-021",
+    "title": "假阳性",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "实际没有效果却被判断为有效。",
+    "explanation": [
+      "假阳性指的是：实际没有效果却被判断为有效。",
+      "理解假阳性时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "假阳性不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-020",
+      "statistics-022"
+    ],
+    "paths": [
+      [
+        "statistics-021",
+        "statistics-020"
+      ],
+      [
+        "statistics-021",
+        "statistics-020",
+        "statistics-022"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-022",
+    "title": "假阴性",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "实际有效果却未被检测出来。",
+    "explanation": [
+      "假阴性指的是：实际有效果却未被检测出来。",
+      "理解假阴性时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "假阴性不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-021",
+      "statistics-023"
+    ],
+    "paths": [
+      [
+        "statistics-022",
+        "statistics-021"
+      ],
+      [
+        "statistics-022",
+        "statistics-021",
+        "statistics-023"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-023",
+    "title": "选择偏差",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "进入研究或样本的机制与结果有关，导致估计失真。",
+    "explanation": [
+      "选择偏差指的是：进入研究或样本的机制与结果有关，导致估计失真。",
+      "理解选择偏差时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "选择偏差不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-022",
+      "statistics-024"
+    ],
+    "paths": [
+      [
+        "statistics-023",
+        "statistics-022"
+      ],
+      [
+        "statistics-023",
+        "statistics-022",
+        "statistics-024"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-024",
+    "title": "测量误差",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "测量值偏离真实值，会削弱结论可靠性。",
+    "explanation": [
+      "测量误差指的是：测量值偏离真实值，会削弱结论可靠性。",
+      "理解测量误差时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "测量误差不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-023",
+      "statistics-025"
+    ],
+    "paths": [
+      [
+        "statistics-024",
+        "statistics-023"
+      ],
+      [
+        "statistics-024",
+        "statistics-023",
+        "statistics-025"
+      ]
+    ]
+  },
+  {
+    "id": "statistics-025",
+    "title": "辛普森悖论",
+    "discipline": "statistics",
+    "topics": [
+      "统计思维",
+      "统计学"
+    ],
+    "summary": "分组趋势和总体趋势可能方向相反。",
+    "explanation": [
+      "辛普森悖论指的是：分组趋势和总体趋势可能方向相反。",
+      "理解辛普森悖论时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "阅读数据报告或设计实验时，可以用它避免把噪声、偏差和相关关系误当成结论。",
+    "misconception": "辛普森悖论不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "数据分析",
+      "实验评估",
+      "风险判断",
+      "研究设计"
+    ],
+    "relatedIds": [
+      "statistics-024"
+    ],
+    "paths": [
+      [
+        "statistics-025",
+        "statistics-024"
+      ],
+      [
+        "statistics-025",
+        "statistics-024"
+      ]
+    ]
+  },
+  {
+    "id": "investing-001",
+    "title": "安全边际",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "以低于估算价值的价格买入，为判断错误留出缓冲。",
+    "explanation": [
+      "安全边际指的是：以低于估算价值的价格买入，为判断错误留出缓冲。",
+      "理解安全边际时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "安全边际不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-002"
+    ],
+    "paths": [
+      [
+        "investing-001",
+        "investing-002"
+      ],
+      [
+        "investing-001",
+        "investing-002"
+      ]
+    ]
+  },
+  {
+    "id": "investing-002",
+    "title": "内在价值",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "资产未来现金流折现后的估计价值。",
+    "explanation": [
+      "内在价值指的是：资产未来现金流折现后的估计价值。",
+      "理解内在价值时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "内在价值不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-001",
+      "investing-003"
+    ],
+    "paths": [
+      [
+        "investing-002",
+        "investing-001"
+      ],
+      [
+        "investing-002",
+        "investing-001",
+        "investing-003"
+      ]
+    ]
+  },
+  {
+    "id": "investing-003",
+    "title": "复利效应",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "收益再投资后，时间会放大增长结果。",
+    "explanation": [
+      "复利效应指的是：收益再投资后，时间会放大增长结果。",
+      "理解复利效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "复利效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-002",
+      "investing-004"
+    ],
+    "paths": [
+      [
+        "investing-003",
+        "investing-002"
+      ],
+      [
+        "investing-003",
+        "investing-002",
+        "investing-004"
+      ]
+    ]
+  },
+  {
+    "id": "investing-004",
+    "title": "波动率",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "资产价格波动程度，常被用作风险指标之一。",
+    "explanation": [
+      "波动率指的是：资产价格波动程度，常被用作风险指标之一。",
+      "理解波动率时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "波动率不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-003",
+      "investing-005"
+    ],
+    "paths": [
+      [
+        "investing-004",
+        "investing-003"
+      ],
+      [
+        "investing-004",
+        "investing-003",
+        "investing-005"
+      ]
+    ]
+  },
+  {
+    "id": "investing-005",
+    "title": "最大回撤",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "投资组合从高点到低点的最大跌幅。",
+    "explanation": [
+      "最大回撤指的是：投资组合从高点到低点的最大跌幅。",
+      "理解最大回撤时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "最大回撤不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-004",
+      "investing-006"
+    ],
+    "paths": [
+      [
+        "investing-005",
+        "investing-004"
+      ],
+      [
+        "investing-005",
+        "investing-004",
+        "investing-006"
+      ]
+    ]
+  },
+  {
+    "id": "investing-006",
+    "title": "夏普比率",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "用单位风险获得的超额收益衡量投资表现。",
+    "explanation": [
+      "夏普比率指的是：用单位风险获得的超额收益衡量投资表现。",
+      "理解夏普比率时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "夏普比率不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-005",
+      "investing-007"
+    ],
+    "paths": [
+      [
+        "investing-006",
+        "investing-005"
+      ],
+      [
+        "investing-006",
+        "investing-005",
+        "investing-007"
+      ]
+    ]
+  },
+  {
+    "id": "investing-007",
+    "title": "资产配置",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "在不同资产类别间分配资金以平衡收益和风险。",
+    "explanation": [
+      "资产配置指的是：在不同资产类别间分配资金以平衡收益和风险。",
+      "理解资产配置时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "资产配置不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-006",
+      "investing-008"
+    ],
+    "paths": [
+      [
+        "investing-007",
+        "investing-006"
+      ],
+      [
+        "investing-007",
+        "investing-006",
+        "investing-008"
+      ]
+    ]
+  },
+  {
+    "id": "investing-008",
+    "title": "再平衡",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "定期把组合权重调整回目标比例。",
+    "explanation": [
+      "再平衡指的是：定期把组合权重调整回目标比例。",
+      "理解再平衡时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "再平衡不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-007",
+      "investing-009"
+    ],
+    "paths": [
+      [
+        "investing-008",
+        "investing-007"
+      ],
+      [
+        "investing-008",
+        "investing-007",
+        "investing-009"
+      ]
+    ]
+  },
+  {
+    "id": "investing-009",
+    "title": "分散化",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "持有不同资产以降低单一风险暴露。",
+    "explanation": [
+      "分散化指的是：持有不同资产以降低单一风险暴露。",
+      "理解分散化时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "分散化不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-008",
+      "investing-010"
+    ],
+    "paths": [
+      [
+        "investing-009",
+        "investing-008"
+      ],
+      [
+        "investing-009",
+        "investing-008",
+        "investing-010"
+      ]
+    ]
+  },
+  {
+    "id": "investing-010",
+    "title": "久期",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "债券价格对利率变化的敏感程度。",
+    "explanation": [
+      "久期指的是：债券价格对利率变化的敏感程度。",
+      "理解久期时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "久期不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-009",
+      "investing-011"
+    ],
+    "paths": [
+      [
+        "investing-010",
+        "investing-009"
+      ],
+      [
+        "investing-010",
+        "investing-009",
+        "investing-011"
+      ]
+    ]
+  },
+  {
+    "id": "investing-011",
+    "title": "市盈率",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "股价相对于每股盈利的估值指标。",
+    "explanation": [
+      "市盈率指的是：股价相对于每股盈利的估值指标。",
+      "理解市盈率时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "市盈率不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-010",
+      "investing-012"
+    ],
+    "paths": [
+      [
+        "investing-011",
+        "investing-010"
+      ],
+      [
+        "investing-011",
+        "investing-010",
+        "investing-012"
+      ]
+    ]
+  },
+  {
+    "id": "investing-012",
+    "title": "市净率",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "股价相对于每股净资产的估值指标。",
+    "explanation": [
+      "市净率指的是：股价相对于每股净资产的估值指标。",
+      "理解市净率时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "市净率不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-011",
+      "investing-013"
+    ],
+    "paths": [
+      [
+        "investing-012",
+        "investing-011"
+      ],
+      [
+        "investing-012",
+        "investing-011",
+        "investing-013"
+      ]
+    ]
+  },
+  {
+    "id": "investing-013",
+    "title": "自由现金流",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "企业经营产生并扣除必要资本开支后的现金。",
+    "explanation": [
+      "自由现金流指的是：企业经营产生并扣除必要资本开支后的现金。",
+      "理解自由现金流时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "自由现金流不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-012",
+      "investing-014"
+    ],
+    "paths": [
+      [
+        "investing-013",
+        "investing-012"
+      ],
+      [
+        "investing-013",
+        "investing-012",
+        "investing-014"
+      ]
+    ]
+  },
+  {
+    "id": "investing-014",
+    "title": "护城河",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "企业长期维持竞争优势和利润的能力。",
+    "explanation": [
+      "护城河指的是：企业长期维持竞争优势和利润的能力。",
+      "理解护城河时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "护城河不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-013",
+      "investing-015"
+    ],
+    "paths": [
+      [
+        "investing-014",
+        "investing-013"
+      ],
+      [
+        "investing-014",
+        "investing-013",
+        "investing-015"
+      ]
+    ]
+  },
+  {
+    "id": "investing-015",
+    "title": "均值回归",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "价格或指标偏离长期水平后可能回到均衡附近。",
+    "explanation": [
+      "均值回归指的是：价格或指标偏离长期水平后可能回到均衡附近。",
+      "理解均值回归时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "均值回归不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-014",
+      "investing-016"
+    ],
+    "paths": [
+      [
+        "investing-015",
+        "investing-014"
+      ],
+      [
+        "investing-015",
+        "investing-014",
+        "investing-016"
+      ]
+    ]
+  },
+  {
+    "id": "investing-016",
+    "title": "动量效应",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "过去表现较强的资产短期内可能继续强势。",
+    "explanation": [
+      "动量效应指的是：过去表现较强的资产短期内可能继续强势。",
+      "理解动量效应时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "动量效应不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-015",
+      "investing-017"
+    ],
+    "paths": [
+      [
+        "investing-016",
+        "investing-015"
+      ],
+      [
+        "investing-016",
+        "investing-015",
+        "investing-017"
+      ]
+    ]
+  },
+  {
+    "id": "investing-017",
+    "title": "风险溢价",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "承担额外风险所要求的额外收益。",
+    "explanation": [
+      "风险溢价指的是：承担额外风险所要求的额外收益。",
+      "理解风险溢价时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "风险溢价不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-016",
+      "investing-018"
+    ],
+    "paths": [
+      [
+        "investing-017",
+        "investing-016"
+      ],
+      [
+        "investing-017",
+        "investing-016",
+        "investing-018"
+      ]
+    ]
+  },
+  {
+    "id": "investing-018",
+    "title": "流动性风险",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "资产难以及时按合理价格买卖的风险。",
+    "explanation": [
+      "流动性风险指的是：资产难以及时按合理价格买卖的风险。",
+      "理解流动性风险时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "流动性风险不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-017",
+      "investing-019"
+    ],
+    "paths": [
+      [
+        "investing-018",
+        "investing-017"
+      ],
+      [
+        "investing-018",
+        "investing-017",
+        "investing-019"
+      ]
+    ]
+  },
+  {
+    "id": "investing-019",
+    "title": "杠杆",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "使用借款或衍生品放大收益和损失。",
+    "explanation": [
+      "杠杆指的是：使用借款或衍生品放大收益和损失。",
+      "理解杠杆时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "杠杆不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-018",
+      "investing-020"
+    ],
+    "paths": [
+      [
+        "investing-019",
+        "investing-018"
+      ],
+      [
+        "investing-019",
+        "investing-018",
+        "investing-020"
+      ]
+    ]
+  },
+  {
+    "id": "investing-020",
+    "title": "仓位管理",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "控制投入资金比例以管理风险和心理压力。",
+    "explanation": [
+      "仓位管理指的是：控制投入资金比例以管理风险和心理压力。",
+      "理解仓位管理时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "仓位管理不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-019",
+      "investing-021"
+    ],
+    "paths": [
+      [
+        "investing-020",
+        "investing-019"
+      ],
+      [
+        "investing-020",
+        "investing-019",
+        "investing-021"
+      ]
+    ]
+  },
+  {
+    "id": "investing-021",
+    "title": "止损",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "当亏损达到预设条件时退出以控制损失。",
+    "explanation": [
+      "止损指的是：当亏损达到预设条件时退出以控制损失。",
+      "理解止损时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "止损不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-020",
+      "investing-022"
+    ],
+    "paths": [
+      [
+        "investing-021",
+        "investing-020"
+      ],
+      [
+        "investing-021",
+        "investing-020",
+        "investing-022"
+      ]
+    ]
+  },
+  {
+    "id": "investing-022",
+    "title": "估值陷阱",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "看似便宜的资产可能因基本面恶化继续下跌。",
+    "explanation": [
+      "估值陷阱指的是：看似便宜的资产可能因基本面恶化继续下跌。",
+      "理解估值陷阱时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "估值陷阱不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-021",
+      "investing-023"
+    ],
+    "paths": [
+      [
+        "investing-022",
+        "investing-021"
+      ],
+      [
+        "investing-022",
+        "investing-021",
+        "investing-023"
+      ]
+    ]
+  },
+  {
+    "id": "investing-023",
+    "title": "成长股",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "市场预期收入或利润能较快增长的股票。",
+    "explanation": [
+      "成长股指的是：市场预期收入或利润能较快增长的股票。",
+      "理解成长股时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "成长股不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-022",
+      "investing-024"
+    ],
+    "paths": [
+      [
+        "investing-023",
+        "investing-022"
+      ],
+      [
+        "investing-023",
+        "investing-022",
+        "investing-024"
+      ]
+    ]
+  },
+  {
+    "id": "investing-024",
+    "title": "价值股",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "价格相对基本面较低、被认为低估的股票。",
+    "explanation": [
+      "价值股指的是：价格相对基本面较低、被认为低估的股票。",
+      "理解价值股时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "价值股不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-023",
+      "investing-025"
+    ],
+    "paths": [
+      [
+        "investing-024",
+        "investing-023"
+      ],
+      [
+        "investing-024",
+        "investing-023",
+        "investing-025"
+      ]
+    ]
+  },
+  {
+    "id": "investing-025",
+    "title": "资本成本",
+    "discipline": "investing",
+    "topics": [
+      "投资与金融",
+      "投资学"
+    ],
+    "summary": "企业为获得资金需要支付或满足的最低回报要求。",
+    "explanation": [
+      "资本成本指的是：企业为获得资金需要支付或满足的最低回报要求。",
+      "理解资本成本时，重点不是背诵定义，而是识别它在真实情境中怎样改变人的判断、资源分配或群体互动。"
+    ],
+    "example": "评估资产、组合或交易决策时，可以用它把收益预期和风险控制放在同一框架中。",
+    "misconception": "资本成本不是万能解释。使用它时仍要结合证据、边界条件和具体语境，避免把复杂问题简化成单一标签。",
+    "useCases": [
+      "投资研究",
+      "风险管理",
+      "资产配置",
+      "财务决策"
+    ],
+    "relatedIds": [
+      "investing-024"
+    ],
+    "paths": [
+      [
+        "investing-025",
+        "investing-024"
+      ],
+      [
+        "investing-025",
+        "investing-024"
+      ]
     ]
   }
 ]
