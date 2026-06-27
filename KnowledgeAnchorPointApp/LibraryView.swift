@@ -4,15 +4,10 @@ import KnowledgeAnchorCore
 struct LibraryView: View {
     let repository: AnchorRepository
     let libraryStore: UserLibraryStore
-    @State private var refreshToken = UUID()
-
-    private var favoriteTerms: [AnchorTerm] {
-        libraryStore.favoriteIds.compactMap { repository.term(id: $0) }
-    }
-
-    private var recentTerms: [AnchorTerm] {
-        libraryStore.recentIds.compactMap { repository.term(id: $0) }
-    }
+    @State private var favoriteTerms: [AnchorTerm] = []
+    @State private var recentTerms: [AnchorTerm] = []
+    @State private var unavailableFavoriteCount = 0
+    @State private var unavailableRecentCount = 0
 
     var body: some View {
         List {
@@ -29,6 +24,10 @@ struct LibraryView: View {
                         }
                     }
                 }
+
+                if unavailableFavoriteCount > 0 {
+                    unavailableText("有 \(unavailableFavoriteCount) 个收藏锚点暂时不可用")
+                }
             }
 
             Section("最近浏览") {
@@ -44,12 +43,33 @@ struct LibraryView: View {
                         }
                     }
                 }
+
+                if unavailableRecentCount > 0 {
+                    unavailableText("有 \(unavailableRecentCount) 条最近浏览暂时不可用")
+                }
             }
         }
-        .id(refreshToken)
         .navigationTitle("收藏")
-        .onAppear {
-            refreshToken = UUID()
+        .onAppear(perform: refreshLibrary)
+        .onReceive(NotificationCenter.default.publisher(for: UserDefaults.didChangeNotification)) { _ in
+            refreshLibrary()
         }
+    }
+
+    private func refreshLibrary() {
+        let favoriteIds = libraryStore.favoriteIds
+        favoriteTerms = favoriteIds.compactMap { repository.term(id: $0) }
+        unavailableFavoriteCount = favoriteIds.count - favoriteTerms.count
+
+        let recentIds = libraryStore.recentIds
+        recentTerms = recentIds.compactMap { repository.term(id: $0) }
+        unavailableRecentCount = recentIds.count - recentTerms.count
+    }
+
+    @ViewBuilder
+    private func unavailableText(_ text: String) -> some View {
+        Text(text)
+            .font(.footnote)
+            .foregroundStyle(.secondary)
     }
 }
